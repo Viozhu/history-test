@@ -8,9 +8,11 @@ misread (usually ①); their text was taken by position and the stray marker str
 
 | 회차 | Source | Fallback | Flagged | OCR marker fixes |
 |---|---|---|---|---|
-| 80 | text | 0 | 2 | 0 |
+| 81 | text | 0 | 4 | 0 |
 
-## 80회 (text)
+## 81회 (text)
 
-- **80-03**: picture options (options are shown inside the question image)
-- **80-13**: picture options (options are shown inside the question image)
+- **81-06**: picture options (options are shown inside the question image)
+- **81-18**: picture options (options are shown inside the question image)
+- **81-25**: picture options (options are shown inside the question image)
+- **81-36**: picture options (options are shown inside the question image)
