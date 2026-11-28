@@ -166,5 +166,13 @@
   "date": null,
   "source": "text",
   "timeLimitMinutes": 80
+ },
+ {
+  "round": 81,
+  "title": "제81회 한국사능력검정시험 심화",
+  "year": 2026,
+  "date": null,
+  "source": "text",
+  "timeLimitMinutes": 80
  }
 ]

@@ -1,0 +1,3381 @@
+{
+ "round": 81,
+ "questions": {
+  "1": {
+   "era": "선사·고조선",
+   "ko": {
+    "clues": [
+     "조개더미(패총)",
+     "농경과 정착 생활이 시작된 시대",
+     "통영 연대도·상노대도·욕지도"
+    ],
+    "identifies": "농경과 정착 생활이 시작되고 해안가에 조개더미를 남긴 시대는 신석기 시대이다.",
+    "correct": "신석기 시대에는 빗살무늬 토기를 만들어 곡식 등 식량을 저장하거나 조리하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "명도전·반량전 등 중국 화폐를 사용한 것은 철기 시대이다.",
+      "belongsTo": "철기 시대"
+     },
+     {
+      "n": 2,
+      "why": "철제 농기구를 사용하여 농사를 지은 것은 철기 시대이다.",
+      "belongsTo": "철기 시대"
+     },
+     {
+      "n": 3,
+      "why": "주로 강가의 동굴이나 막집에 거주한 것은 이동 생활을 한 구석기 시대이다.",
+      "belongsTo": "구석기 시대"
+     },
+     {
+      "n": 5,
+      "why": "많은 인력을 동원하여 고인돌을 축조한 것은 계급이 발생한 청동기 시대이다.",
+      "belongsTo": "청동기 시대"
+     }
+    ],
+    "point": "농경·정착·조개더미·빗살무늬 토기는 신석기, 동굴·막집은 구석기, 고인돌은 청동기이다."
+   },
+   "en": {
+    "clues": [
+     "조개더미 (shell mound, 패총)",
+     "the age when farming and settled life began",
+     "Yeondaedo, Sangnodaedo and Yokjido islands off Tongyeong"
+    ],
+    "identifies": "The age when farming and settled life began and people left shell mounds along the coast is the Neolithic Age (신석기 시대).",
+    "correct": "In the Neolithic Age people made 빗살무늬 토기 (comb-pattern pottery) to store and cook food such as grain.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Using Chinese coins such as 명도전 (Mingdao knife coins) and 반량전 (Banliang coins) belongs to the Iron Age.",
+      "belongsTo": "Iron Age (철기)"
+     },
+     {
+      "n": 2,
+      "why": "Farming with iron tools belongs to the Iron Age.",
+      "belongsTo": "Iron Age (철기)"
+     },
+     {
+      "n": 3,
+      "why": "Living mainly in caves or 막집 (makjip, temporary huts) by rivers belongs to the mobile Paleolithic Age.",
+      "belongsTo": "Paleolithic Age (구석기)"
+     },
+     {
+      "n": 5,
+      "why": "Mobilising large workforces to build 고인돌 (dolmens) belongs to the Bronze Age, when classes emerged.",
+      "belongsTo": "Bronze Age (청동기)"
+     }
+    ],
+    "point": "Farming, settlement, shell mounds and comb-pattern pottery mean Neolithic; caves and huts mean Paleolithic; dolmens mean Bronze Age."
+   }
+  },
+  "2": {
+   "era": "선사·고조선",
+   "ko": {
+    "clues": [
+     "준왕",
+     "연(燕)에서 온 위만",
+     "망명",
+     "박사로 삼아 서쪽 변경을 지키게 함"
+    ],
+    "identifies": "준왕이 연에서 망명해 온 위만을 박사로 삼아 서쪽 변경을 지키게 한 나라는 고조선이다.",
+    "correct": "위만 조선은 한(漢)과 한반도 남부의 진국(辰國) 사이에서 중계 무역을 하며 이익을 독점하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "솔빈부의 말을 특산물로 수출한 나라는 발해이다.",
+      "belongsTo": "발해"
+     },
+     {
+      "n": 2,
+      "why": "집집마다 부경이라는 창고가 있었던 나라는 고구려이다.",
+      "belongsTo": "고구려"
+     },
+     {
+      "n": 3,
+      "why": "당항성·영암이 국제 무역항으로 번성한 것은 통일 신라 때이다.",
+      "belongsTo": "통일 신라"
+     },
+     {
+      "n": 4,
+      "why": "조세 수취를 위해 3년마다 촌락 문서(민정 문서)를 작성한 것은 통일 신라이다.",
+      "belongsTo": "통일 신라"
+     }
+    ],
+    "point": "위만 망명·준왕은 고조선, 고조선(위만 조선)은 한과 진 사이 중계 무역으로 성장하였다."
+   },
+   "en": {
+    "clues": [
+     "King Jun (준왕)",
+     "Wiman (위만) from Yan (연, 燕)",
+     "came as a refugee",
+     "made a 박사 (paksa, erudite) and set to guard the western frontier"
+    ],
+    "identifies": "The state where King Jun made the Yan refugee Wiman an erudite and had him guard the western frontier is Gojoseon (고조선).",
+    "correct": "Wiman Joseon carried on intermediary trade between Han (한, 漢) China and 진국 (Jinguk, 辰國) in the southern peninsula, monopolising its profits.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Exporting horses of 솔빈부 (Solbin Prefecture) as a specialty was Balhae.",
+      "belongsTo": "Balhae (발해)"
+     },
+     {
+      "n": 2,
+      "why": "Every household having a storehouse called 부경 (bugyeong) was Goguryeo.",
+      "belongsTo": "Goguryeo (고구려)"
+     },
+     {
+      "n": 3,
+      "why": "Danghangseong and Yeongam thriving as international trade ports was Unified Silla.",
+      "belongsTo": "Unified Silla (통일 신라)"
+     },
+     {
+      "n": 4,
+      "why": "Compiling 촌락 문서 (village registers) every three years for taxation was Unified Silla.",
+      "belongsTo": "Unified Silla (통일 신라)"
+     }
+    ],
+    "point": "Wiman's flight and King Jun mean Gojoseon, which grew rich on intermediary trade between Han and Jin."
+   }
+  },
+  "3": {
+   "era": "선사·고조선",
+   "ko": {
+    "clues": [
+     "읍군, 삼로",
+     "단궁, 과하마, 반어피",
+     "무천"
+    ],
+    "identifies": "읍군·삼로라는 군장, 단궁·과하마·반어피 특산물, 무천 제천 행사는 동예를 가리킨다.",
+    "correct": "동예에는 다른 부족의 영역을 침범하면 노비나 소·말로 변상하게 하는 책화가 있어 읍락 간 경계를 중시하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "혼인 풍습으로 서옥제가 있었던 나라는 고구려이다.",
+      "belongsTo": "고구려"
+     },
+     {
+      "n": 2,
+      "why": "신성 지역인 소도가 존재하였던 곳은 삼한이다.",
+      "belongsTo": "삼한"
+     },
+     {
+      "n": 3,
+      "why": "물건을 훔치면 12배로 갚게 한 1책 12법은 부여(와 고구려)의 법이다.",
+      "belongsTo": "부여"
+     },
+     {
+      "n": 5,
+      "why": "여러 가(加)들이 각각 사출도를 주관한 나라는 부여이다.",
+      "belongsTo": "부여"
+     }
+    ],
+    "point": "동예는 읍군·삼로, 단궁·과하마·반어피, 무천, 책화로 정리한다."
+   },
+   "en": {
+    "clues": [
+     "읍군, 삼로 (eupgun, samno — local chiefs)",
+     "단궁, 과하마, 반어피 (short bows, small horses, seal skins)",
+     "무천 (Mucheon, heaven-worship festival)"
+    ],
+    "identifies": "Chiefs called eupgun and samno, specialties of short bows, small horses and seal skins, and the Mucheon festival point to Dongye (동예).",
+    "correct": "Dongye had 책화 (chaekhwa, compensation for trespass), requiring slaves, cattle or horses as payment for entering another group's territory, so village boundaries were strictly observed.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The marriage custom 서옥제 (seookje, groom living in the bride's house) belonged to Goguryeo.",
+      "belongsTo": "Goguryeo (고구려)"
+     },
+     {
+      "n": 2,
+      "why": "The sacred zone 소도 (sodo) existed in the Samhan.",
+      "belongsTo": "Samhan (삼한)"
+     },
+     {
+      "n": 3,
+      "why": "Repaying theft twelvefold (1책 12법) was the law of Buyeo (and Goguryeo).",
+      "belongsTo": "Buyeo (부여)"
+     },
+     {
+      "n": 5,
+      "why": "The various 가 (ga, clan chiefs) each governing a 사출도 (sachuldo, four outer districts) was Buyeo.",
+      "belongsTo": "Buyeo (부여)"
+     }
+    ],
+    "point": "Dongye = eupgun/samno, short bows/small horses/seal skins, Mucheon and chaekhwa."
+   }
+  },
+  "4": {
+   "era": "삼국·남북국",
+   "ko": {
+    "clues": [
+     "한강 유역으로 진출",
+     "북한산 순수비",
+     "'개국' 연호",
+     "황룡사 건립",
+     "화랑도 개편"
+    ],
+    "identifies": "한강 유역을 차지하고 북한산 순수비를 세우며 개국 연호를 쓰고 화랑도를 개편한 왕은 신라 진흥왕이다.",
+    "correct": "진흥왕 때 거칠부가 왕명을 받아 역사서인 국사를 편찬하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "원광이 수에 군사를 청하는 걸사표를 지은 것은 진평왕 때이다.",
+      "belongsTo": "진평왕"
+     },
+     {
+      "n": 3,
+      "why": "비담과 염종의 난이 진압된 것은 선덕 여왕 말년에서 진덕 여왕 즉위 무렵이다.",
+      "belongsTo": "선덕 여왕"
+     },
+     {
+      "n": 4,
+      "why": "이차돈의 순교를 계기로 불교가 공인된 것은 법흥왕 때이다.",
+      "belongsTo": "법흥왕"
+     },
+     {
+      "n": 5,
+      "why": "독서삼품과가 시행된 것은 통일 신라 원성왕 때이다.",
+      "belongsTo": "원성왕"
+     }
+    ],
+    "point": "진흥왕: 한강 유역 확보·순수비·화랑도 개편·국사 편찬, 법흥왕: 불교 공인·율령 반포."
+   },
+   "en": {
+    "clues": [
+     "advanced into the Han River basin",
+     "Bukhansan 순수비 (monument of royal inspection)",
+     "era name 개국 (Gaeguk)",
+     "construction of Hwangnyongsa",
+     "reorganisation of the 화랑도 (Hwarang corps)"
+    ],
+    "identifies": "The king who took the Han River basin, erected the Bukhansan monument, used the era name Gaeguk and reorganised the Hwarang was King Jinheung (진흥왕) of Silla.",
+    "correct": "Under King Jinheung, Geochilbu (거칠부) compiled the history 국사 (Guksa) by royal order.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Won'gwang (원광) writing the 걸사표 (memorial requesting Sui troops) was under King Jinpyeong.",
+      "belongsTo": "King Jinpyeong (진평왕)"
+     },
+     {
+      "n": 3,
+      "why": "The suppression of the Bidam and Yeomjong revolt was at the end of Queen Seondeok's reign and the accession of Queen Jindeok.",
+      "belongsTo": "Queen Seondeok (선덕 여왕)"
+     },
+     {
+      "n": 4,
+      "why": "The official recognition of Buddhism after Ichadon's martyrdom was under King Beopheung.",
+      "belongsTo": "King Beopheung (법흥왕)"
+     },
+     {
+      "n": 5,
+      "why": "The 독서삼품과 (dokseo sampumgwa, reading-based official selection) was under King Wonseong of Unified Silla.",
+      "belongsTo": "King Wonseong (원성왕)"
+     }
+    ],
+    "point": "Jinheung: Han River basin, inspection monuments, Hwarang reform, Guksa; Beopheung: recognition of Buddhism and promulgation of codes."
+   }
+  },
+  "5": {
+   "era": "삼국·남북국",
+   "ko": {
+    "clues": [
+     "관구검이 환도성을 공격",
+     "유유의 거짓 항복",
+     "영락 9년",
+     "보병과 기병 5만 명을 보내 신라를 구원"
+    ],
+    "identifies": "(가)는 3세기 동천왕 때 위 관구검의 침입, (나)는 400년 광개토 대왕의 신라 구원이다.",
+    "correct": "두 사건 사이인 4세기 초(313년) 미천왕이 낙랑군을 축출하여 영토를 확장하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "영양왕 때 온달이 아단성을 공격한 것은 6세기 말로 (나) 이후이다.",
+      "belongsTo": "영양왕"
+     },
+     {
+      "n": 2,
+      "why": "을지문덕의 살수 대첩은 612년 영양왕 때로 (나) 이후이다.",
+      "belongsTo": "영양왕"
+     },
+     {
+      "n": 4,
+      "why": "연개소문이 정변을 일으켜 영류왕을 시해한 것은 642년으로 (나) 이후이다.",
+      "belongsTo": "고구려 말기"
+     },
+     {
+      "n": 5,
+      "why": "장수왕의 평양 천도와 남진 정책은 427년 이후로 (나) 이후이다.",
+      "belongsTo": "장수왕"
+     }
+    ],
+    "point": "동천왕(관구검 침입) → 미천왕(낙랑 축출) → 고국원왕 → 소수림왕 → 광개토 대왕(신라 구원) → 장수왕(평양 천도)."
+   },
+   "en": {
+    "clues": [
+     "Guanqiu Jian (관구검) attacked Hwando Fortress",
+     "Yuyu's (유유) false surrender",
+     "9th year of Yeongnak (영락)",
+     "sent 50,000 infantry and cavalry to rescue Silla"
+    ],
+    "identifies": "(A) is the invasion by Wei general Guanqiu Jian under King Dongcheon in the 3rd century; (B) is King Gwanggaeto's rescue of Silla in 400.",
+    "correct": "Between the two, in the early 4th century (313), King Micheon (미천왕) expelled the Lelang Commandery (낙랑군) and expanded the territory.",
+    "options": [
+     {
+      "n": 1,
+      "why": "On Dal (온달) attacking Adan Fortress under King Yeongyang was in the late 6th century, after (B).",
+      "belongsTo": "King Yeongyang (영양왕)"
+     },
+     {
+      "n": 2,
+      "why": "Eulji Mundeok's victory at Salsu over the Sui was in 612 under King Yeongyang, after (B).",
+      "belongsTo": "King Yeongyang (영양왕)"
+     },
+     {
+      "n": 4,
+      "why": "Yeon Gaesomun's coup and killing of King Yeongnyu was in 642, after (B).",
+      "belongsTo": "Late Goguryeo (고구려 말기)"
+     },
+     {
+      "n": 5,
+      "why": "King Jangsu's move of the capital to Pyongyang and southward expansion came from 427, after (B).",
+      "belongsTo": "King Jangsu (장수왕)"
+     }
+    ],
+    "point": "Dongcheon (Wei invasion) → Micheon (expels Lelang) → Gogugwon → Sosurim → Gwanggaeto (rescues Silla) → Jangsu (Pyongyang capital)."
+   }
+  },
+  "6": {
+   "era": "삼국·남북국",
+   "ko": {
+    "clues": [
+     "고령 지산동 고분군",
+     "남원 유곡리와 두락리 고분군",
+     "풍부한 철을 생산",
+     "낙랑, 왜와 교류"
+    ],
+    "identifies": "고령 지산동 고분군과 유사한 유물, 풍부한 철 생산, 낙랑·왜와의 교류는 가야(대가야)를 가리킨다.",
+    "correct": "①은 철제 판갑옷과 투구로, 철이 풍부하였던 가야의 대표적인 문화유산이다.",
+    "options": [
+     {
+      "n": 2,
+      "why": "②는 부여 능산리 절터에서 출토된 백제 금동 대향로이다.",
+      "belongsTo": "백제"
+     },
+     {
+      "n": 3,
+      "why": "③은 경주 호우총에서 출토된 호우명 그릇으로, 고구려와 신라의 관계를 보여 준다.",
+      "belongsTo": "고구려·신라"
+     },
+     {
+      "n": 4,
+      "why": "④는 백제가 왜에 보낸 것으로 알려진 칠지도이다.",
+      "belongsTo": "백제"
+     },
+     {
+      "n": 5,
+      "why": "⑤는 광배를 갖춘 금동 불상으로, 철제 갑옷 같은 가야의 대표 유물이 아니다."
+     }
+    ],
+    "point": "가야는 철제 판갑옷·투구, 금동 대향로·칠지도는 백제, 호우명 그릇은 고구려·신라 관계를 보여 준다."
+   },
+   "en": {
+    "clues": [
+     "Jisan-dong tombs in Goryeong",
+     "Yugok-ri and Durak-ri tombs in Namwon",
+     "produced abundant iron",
+     "exchanged with Lelang (낙랑) and Wa (왜)"
+    ],
+    "identifies": "Artefacts like those of the Goryeong Jisan-dong tombs, abundant iron and exchange with Lelang and Wa point to Gaya (가야, Daegaya).",
+    "correct": "Option 1 is an iron 판갑옷 (plate armour) and helmet, a representative heritage item of iron-rich Gaya.",
+    "options": [
+     {
+      "n": 2,
+      "why": "Option 2 is the Baekje 금동 대향로 (gilt-bronze incense burner) from the Neungsan-ri temple site in Buyeo.",
+      "belongsTo": "Baekje (백제)"
+     },
+     {
+      "n": 3,
+      "why": "Option 3 is the 호우명 그릇 (Houmyeong bronze bowl) from the Houchong tomb in Gyeongju, showing Goguryeo–Silla relations.",
+      "belongsTo": "Goguryeo·Silla (고구려·신라)"
+     },
+     {
+      "n": 4,
+      "why": "Option 4 is the 칠지도 (Seven-Branched Sword), said to have been sent by Baekje to Wa.",
+      "belongsTo": "Baekje (백제)"
+     },
+     {
+      "n": 5,
+      "why": "Option 5 is a gilt-bronze Buddhist statue with a mandorla, not a representative Gaya artefact like iron armour."
+     }
+    ],
+    "point": "Gaya = iron plate armour and helmets; the gilt-bronze incense burner and Seven-Branched Sword are Baekje; the Houmyeong bowl shows Goguryeo–Silla ties."
+   }
+  },
+  "7": {
+   "era": "삼국·남북국",
+   "ko": {
+    "clues": [
+     "윤충이 신라 대야성을 공격",
+     "계백의 결사대 5천 명, 황산",
+     "흑치상지, 복신과 호응"
+    ],
+    "identifies": "백제 의자왕의 대야성 공격(642), 황산벌 전투(660), 멸망 이후의 백제 부흥 운동이다.",
+    "correct": "(가) 642년 대야성 함락 → (다) 660년 황산벌 전투 → (나) 백제 멸망 이후 흑치상지·복신의 부흥 운동 순이다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "부흥 운동 (나)는 백제 멸망 직전의 황산벌 전투 (다)보다 뒤이다."
+     },
+     {
+      "n": 3,
+      "why": "부흥 운동 (나)가 가장 먼저 올 수 없으며, (가)가 가장 앞선다."
+     },
+     {
+      "n": 4,
+      "why": "부흥 운동 (나)는 마지막이고 642년 (가)가 가장 앞선다."
+     },
+     {
+      "n": 5,
+      "why": "660년 황산벌 전투 (다)는 642년 대야성 공격 (가)보다 뒤이다."
+     }
+    ],
+    "point": "대야성 함락(642) → 황산벌 전투·사비성 함락(660) → 복신·도침·흑치상지의 부흥 운동 → 백강 전투(663)."
+   },
+   "en": {
+    "clues": [
+     "General Yunchung attacked Silla's Daeya Fortress",
+     "Gyebaek's 5,000-man suicide squad at Hwangsan",
+     "Heukchi Sangji, in concert with Boksin"
+    ],
+    "identifies": "These are King Uija's attack on Daeya Fortress (642), the Battle of Hwangsanbeol (660) and the Baekje restoration movement after its fall.",
+    "correct": "(A) fall of Daeya Fortress in 642 → (C) Battle of Hwangsanbeol in 660 → (B) the restoration movement of Heukchi Sangji and Boksin after Baekje fell.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The restoration movement (B) came after the Battle of Hwangsanbeol (C), just before Baekje fell."
+     },
+     {
+      "n": 3,
+      "why": "The restoration movement (B) cannot come first; (A) is the earliest."
+     },
+     {
+      "n": 4,
+      "why": "The restoration movement (B) is last, and (A) of 642 is the earliest."
+     },
+     {
+      "n": 5,
+      "why": "The Battle of Hwangsanbeol (C) in 660 came after the attack on Daeya Fortress (A) in 642."
+     }
+    ],
+    "point": "Daeya Fortress falls (642) → Hwangsanbeol and fall of Sabi (660) → restoration movement of Boksin, Dochim and Heukchi Sangji → Battle of Baekgang (663)."
+   }
+  },
+  "8": {
+   "era": "삼국·남북국",
+   "ko": {
+    "clues": [
+     "김주원",
+     "알천의 물이 넘쳐 왕궁에 도착하지 못함",
+     "왕이 되지 못함"
+    ],
+    "identifies": "김주원이 알천의 홍수로 입궁하지 못해 김경신(원성왕)이 즉위한 785년의 상황이다.",
+    "correct": "원성왕 즉위 이후인 진성 여왕 때(894) 최치원이 시무책 10여 조를 올렸다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "김대성이 불국사 조성을 주도한 것은 8세기 중엽 경덕왕 때로 이전이다.",
+      "belongsTo": "경덕왕"
+     },
+     {
+      "n": 2,
+      "why": "혜공왕이 귀족 세력에게 피살된 것은 780년으로 원성왕 즉위 이전이다.",
+      "belongsTo": "혜공왕"
+     },
+     {
+      "n": 3,
+      "why": "김춘추가 진골 최초로 왕위에 오른 것은 654년으로 이전이다.",
+      "belongsTo": "태종 무열왕"
+     },
+     {
+      "n": 4,
+      "why": "왕의 장인 김흠돌의 반란은 681년 신문왕 즉위 초로 이전이다.",
+      "belongsTo": "신문왕"
+     }
+    ],
+    "point": "혜공왕 피살(780) → 선덕왕 → 원성왕 즉위(785, 김주원 탈락) → 김헌창의 난(822) → 최치원 시무 10여 조(894)."
+   },
+   "en": {
+    "clues": [
+     "Kim Ju-won (김주원)",
+     "could not reach the palace because the Alcheon stream flooded",
+     "failed to become king"
+    ],
+    "identifies": "This is 785, when Kim Ju-won was kept out of the palace by the Alcheon flood and Kim Gyeong-sin took the throne as King Wonseong (원성왕).",
+    "correct": "After Wonseong's accession, under Queen Jinseong (894), Choe Chi-won (최치원) submitted his ten-plus 시무책 (proposals for reform).",
+    "options": [
+     {
+      "n": 1,
+      "why": "Kim Dae-seong leading the building of Bulguksa was under King Gyeongdeok in the mid-8th century, earlier.",
+      "belongsTo": "King Gyeongdeok (경덕왕)"
+     },
+     {
+      "n": 2,
+      "why": "King Hyegong was killed by aristocrats in 780, before Wonseong's accession.",
+      "belongsTo": "King Hyegong (혜공왕)"
+     },
+     {
+      "n": 3,
+      "why": "Kim Chun-chu becoming the first 진골 (jingol, true-bone) king was in 654, earlier.",
+      "belongsTo": "King Muyeol (태종 무열왕)"
+     },
+     {
+      "n": 4,
+      "why": "The revolt of the king's father-in-law Kim Heum-dol was in 681 at the start of King Sinmun's reign, earlier.",
+      "belongsTo": "King Sinmun (신문왕)"
+     }
+    ],
+    "point": "Hyegong killed (780) → Seondeok → Wonseong (785, Kim Ju-won passed over) → Kim Heon-chang's revolt (822) → Choe Chi-won's reform proposals (894)."
+   }
+  },
+  "9": {
+   "era": "삼국·남북국",
+   "ko": {
+    "clues": [
+     "완산에 도읍하여 나라를 세우다",
+     "금성을 습격하여 경애왕을 죽게 하다",
+     "신검에 의해 금산사에 유폐되다"
+    ],
+    "identifies": "완산주에 도읍하여 후백제를 세우고 경애왕을 죽게 했으며 아들 신검에 의해 금산사에 유폐된 인물은 견훤이다.",
+    "correct": "견훤은 중국 오월(吳越)에 사신을 보내 외교 관계를 맺고 검교태보의 직을 받았다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "금마저(익산)에 미륵사를 창건한 것은 백제 무왕이다.",
+      "belongsTo": "백제 무왕"
+     },
+     {
+      "n": 2,
+      "why": "수덕만세 등 독자적인 연호를 사용한 것은 궁예이다.",
+      "belongsTo": "궁예"
+     },
+     {
+      "n": 3,
+      "why": "정계와 계백료서를 지어 관리의 규범을 제시한 것은 고려 태조 왕건이다.",
+      "belongsTo": "고려 태조"
+     },
+     {
+      "n": 5,
+      "why": "전시과 제도를 마련한 것은 고려 경종 때이다.",
+      "belongsTo": "고려 경종"
+     }
+    ],
+    "point": "견훤: 완산주 도읍·오월과 외교·경애왕 살해·금산사 유폐, 궁예: 무태·성책·수덕만세 연호와 광평성."
+   },
+   "en": {
+    "clues": [
+     "founded a state with its capital at Wansan",
+     "raided Geumseong and drove King Gyeongae to his death",
+     "confined at Geumsansa by Singeom"
+    ],
+    "identifies": "The man who founded Later Baekje at Wansan, caused King Gyeongae's death and was confined at Geumsansa by his son Singeom is Gyeon Hwon (견훤).",
+    "correct": "Gyeon Hwon sent envoys to Wuyue (오월, 吳越) in China and received the title 검교태보 (Jianjiao Taibao).",
+    "options": [
+     {
+      "n": 1,
+      "why": "Founding Mireuksa at Geummajeo (Iksan) was King Mu of Baekje.",
+      "belongsTo": "King Mu of Baekje (백제 무왕)"
+     },
+     {
+      "n": 2,
+      "why": "Using his own era names such as 수덕만세 (Sudeok Manse) was Gung Ye.",
+      "belongsTo": "Gung Ye (궁예)"
+     },
+     {
+      "n": 3,
+      "why": "Writing 정계 (Jeonggye) and 계백료서 (Admonitions to Officials) was Taejo Wang Geon of Goryeo.",
+      "belongsTo": "Goryeo Taejo (고려 태조)"
+     },
+     {
+      "n": 5,
+      "why": "Establishing the 전시과 (jeonsigwa, field-and-woodland allotment system) was under King Gyeongjong of Goryeo.",
+      "belongsTo": "King Gyeongjong of Goryeo (고려 경종)"
+     }
+    ],
+    "point": "Gyeon Hwon: capital at Wansan, diplomacy with Wuyue, death of King Gyeongae, confinement at Geumsansa; Gung Ye: own era names and the Gwangpyeongseong."
+   }
+  },
+  "10": {
+   "era": "삼국·남북국",
+   "ko": {
+    "clues": [
+     "732년 무왕",
+     "장문휴가 수군을 이끌고 등주를 공격",
+     "등주자사 위준의 묘지명"
+    ],
+    "identifies": "무왕이 장문휴를 보내 당의 등주를 공격한 나라는 발해이다.",
+    "correct": "광평성을 비롯한 각종 정치 기구를 마련한 것은 궁예가 세운 후고구려(태봉)이므로 발해에 대한 설명으로 옳지 않다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "발해는 문왕 때 최고 교육 기관으로 주자감을 설립하였다(옳은 설명).",
+      "belongsTo": "발해"
+     },
+     {
+      "n": 2,
+      "why": "발해는 감찰 기구로 중정대를 두었다(옳은 설명).",
+      "belongsTo": "발해"
+     },
+     {
+      "n": 4,
+      "why": "발해는 선왕 때 5경 15부 62주의 지방 행정 조직을 정비하였다(옳은 설명).",
+      "belongsTo": "발해"
+     },
+     {
+      "n": 5,
+      "why": "발해는 서적 관리와 문서 작성을 맡은 문적원을 두었다(옳은 설명).",
+      "belongsTo": "발해"
+     }
+    ],
+    "point": "발해: 3성 6부·정당성·중정대·주자감·문적원·5경 15부 62주, 광평성은 후고구려(태봉)의 최고 기구이다."
+   },
+   "en": {
+    "clues": [
+     "King Mu in 732",
+     "Jang Mun-hyu led a navy to attack Dengzhou (등주)",
+     "epitaph of Wei Jun, prefect of Dengzhou"
+    ],
+    "identifies": "The state whose King Mu sent Jang Mun-hyu to attack Tang's Dengzhou is Balhae (발해).",
+    "correct": "Setting up the 광평성 (Gwangpyeongseong) and other organs was Later Goguryeo (Taebong) founded by Gung Ye, so it is not a correct statement about Balhae.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Balhae founded the 주자감 (Jujagam, royal academy) under King Mun (a correct statement).",
+      "belongsTo": "Balhae (발해)"
+     },
+     {
+      "n": 2,
+      "why": "Balhae had the 중정대 (Jungjeongdae) as its censorate (a correct statement).",
+      "belongsTo": "Balhae (발해)"
+     },
+     {
+      "n": 4,
+      "why": "Balhae organised its provinces into 5 capitals, 15 prefectures and 62 districts under King Seon (a correct statement).",
+      "belongsTo": "Balhae (발해)"
+     },
+     {
+      "n": 5,
+      "why": "Balhae had the 문적원 (Munjeogwon) to manage books and draft documents (a correct statement).",
+      "belongsTo": "Balhae (발해)"
+     }
+    ],
+    "point": "Balhae: 3 chancelleries and 6 ministries, Jeongdangseong, Jungjeongdae, Jujagam, Munjeogwon, 5 capitals/15 prefectures/62 districts; the Gwangpyeongseong belongs to Later Goguryeo (Taebong)."
+   }
+  },
+  "11": {
+   "era": "고려",
+   "ko": {
+    "clues": [
+     "고려 제15대 왕",
+     "남경에 궁궐을 건설",
+     "별무반 창설",
+     "동생 의천의 해동 천태종 개창 지원"
+    ],
+    "identifies": "남경 건설, 별무반 창설, 의천의 천태종 개창 지원은 고려 숙종의 업적이다.",
+    "correct": "숙종은 의천의 건의로 주전도감을 설치하고 해동통보 등의 화폐를 발행하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "관학 진흥을 위해 양현고를 설치한 것은 예종이다.",
+      "belongsTo": "고려 예종"
+     },
+     {
+      "n": 3,
+      "why": "전국에 12목을 설치하고 지방관을 파견한 것은 성종이다.",
+      "belongsTo": "고려 성종"
+     },
+     {
+      "n": 4,
+      "why": "호족 세력을 견제하기 위해 노비안검법을 실시한 것은 광종이다.",
+      "belongsTo": "고려 광종"
+     },
+     {
+      "n": 5,
+      "why": "국자감을 성균관으로 개칭하고 유학 교육을 강화한 것은 고려 후기 공민왕 때이다.",
+      "belongsTo": "고려 공민왕"
+     }
+    ],
+    "point": "숙종: 별무반·남경 개창·주전도감(해동통보), 예종: 동북 9성·양현고·국학 7재."
+   },
+   "en": {
+    "clues": [
+     "15th king of Goryeo",
+     "built a palace at Namgyeong (남경, Seoul)",
+     "created the 별무반 (Byeolmuban, special army)",
+     "supported his brother Uicheon's Haedong Cheontae school"
+    ],
+    "identifies": "Building Namgyeong, creating the Byeolmuban and supporting Uicheon's Cheontae school are achievements of King Sukjong (숙종) of Goryeo.",
+    "correct": "On Uicheon's advice, Sukjong set up the 주전도감 (Jujeondogam, Mint Office) and issued coins such as 해동통보 (Haedong Tongbo).",
+    "options": [
+     {
+      "n": 1,
+      "why": "Setting up the 양현고 (Yanghyeongo, scholarship foundation) to revive state schools was King Yejong.",
+      "belongsTo": "King Yejong (예종)"
+     },
+     {
+      "n": 3,
+      "why": "Establishing 12 목 (mok, provinces) and dispatching local officials was King Seongjong.",
+      "belongsTo": "King Seongjong (성종)"
+     },
+     {
+      "n": 4,
+      "why": "Enforcing the 노비안검법 (Slave Review Act) to check local magnates was King Gwangjong.",
+      "belongsTo": "King Gwangjong (광종)"
+     },
+     {
+      "n": 5,
+      "why": "Renaming the Gukjagam as 성균관 (Seonggyungwan) and strengthening Confucian education was under King Gongmin in late Goryeo.",
+      "belongsTo": "King Gongmin (공민왕)"
+     }
+    ],
+    "point": "Sukjong: Byeolmuban, Namgyeong, Mint Office (Haedong Tongbo); Yejong: nine fortresses in the northeast, Yanghyeongo, seven specialised courses."
+   }
+  },
+  "12": {
+   "era": "고려",
+   "ko": {
+    "clues": [
+     "김보당이 군사를 일으킴",
+     "정중부와 이의방을 타도하고 이전 왕을 다시 모시려 함",
+     "유경 등이 최의를 제거",
+     "정방을 편전 옆으로 옮김"
+    ],
+    "identifies": "(가)는 김보당의 난(1173)과 최씨 정권 붕괴(1258) 사이의 무신 집권기이다.",
+    "correct": "이 시기인 1196년 이의민을 제거하고 집권한 최충헌이 명종에게 봉사 10조를 올려 시정 개혁을 건의하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "묘청 등이 서경 천도를 주장한 것은 무신 정변 이전 인종 때이다.",
+      "belongsTo": "고려 인종"
+     },
+     {
+      "n": 2,
+      "why": "이자겸이 금의 사대 요구를 수용한 것은 무신 정변 이전 인종 때이다.",
+      "belongsTo": "고려 인종"
+     },
+     {
+      "n": 3,
+      "why": "강조가 정변을 일으켜 김치양을 제거한 것은 1009년 목종 때이다.",
+      "belongsTo": "고려 목종"
+     },
+     {
+      "n": 4,
+      "why": "유인우·이자춘 등이 쌍성총관부를 수복한 것은 1356년 공민왕 때이다.",
+      "belongsTo": "고려 공민왕"
+     }
+    ],
+    "point": "무신 정변(1170) → 김보당의 난(1173) → 최충헌 집권·봉사 10조(1196) → 최의 제거(1258)."
+   },
+   "en": {
+    "clues": [
+     "Kim Bo-dang raised troops",
+     "aimed to overthrow Jeong Jung-bu and Yi Ui-bang and restore the former king",
+     "Yu Gyeong and others removed Choe Ui",
+     "moved the 정방 (Jeongbang, personnel office) beside the royal hall"
+    ],
+    "identifies": "(A) is the military-rule period between Kim Bo-dang's revolt (1173) and the fall of the Choe regime (1258).",
+    "correct": "In this period, in 1196, Choe Chung-heon, who seized power by killing Yi Ui-min, submitted the 봉사 10조 (Ten Injunctions for reform) to King Myeongjong.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Myocheong and others urging a move of the capital to Seogyeong was under King Injong, before the military coup.",
+      "belongsTo": "King Injong (인종)"
+     },
+     {
+      "n": 2,
+      "why": "Yi Ja-gyeom accepting Jin's demand for vassal status was under King Injong, before the military coup.",
+      "belongsTo": "King Injong (인종)"
+     },
+     {
+      "n": 3,
+      "why": "Gang Jo's coup removing Kim Chi-yang was in 1009 under King Mokjong.",
+      "belongsTo": "King Mokjong (목종)"
+     },
+     {
+      "n": 4,
+      "why": "Yu In-u and Yi Ja-chun recovering the 쌍성총관부 (Ssangseong Commandery) was in 1356 under King Gongmin.",
+      "belongsTo": "King Gongmin (공민왕)"
+     }
+    ],
+    "point": "Military coup (1170) → Kim Bo-dang's revolt (1173) → Choe Chung-heon in power, Ten Injunctions (1196) → Choe Ui removed (1258)."
+   }
+  },
+  "13": {
+   "era": "고려",
+   "ko": {
+    "clues": [
+     "황산대첩비",
+     "이성계",
+     "적장 아지발도"
+    ],
+    "identifies": "이성계가 황산에서 아지발도를 죽이고 물리친 (가)는 왜구이다.",
+    "correct": "고려는 창왕 때(1389) 박위를 파견하여 왜구의 근거지인 쓰시마섬을 토벌하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "강화도로 도읍을 옮겨 항전한 것은 몽골의 침입에 대한 대응이다.",
+      "belongsTo": "몽골"
+     },
+     {
+      "n": 3,
+      "why": "서희를 보내 소손녕과 외교 담판을 벌인 것은 거란의 침입에 대한 대응이다.",
+      "belongsTo": "거란"
+     },
+     {
+      "n": 4,
+      "why": "대장도감을 설치하여 팔만대장경을 간행한 것은 몽골의 침입에 대한 대응이다.",
+      "belongsTo": "몽골"
+     },
+     {
+      "n": 5,
+      "why": "철령위 설치에 반발하여 요동 정벌을 추진한 것은 명에 대한 대응이다.",
+      "belongsTo": "명"
+     }
+    ],
+    "point": "왜구: 최영 홍산 대첩, 최무선 진포 대첩, 이성계 황산 대첩, 박위 쓰시마 토벌."
+   },
+   "en": {
+    "clues": [
+     "황산대첩비 (monument to the great victory at Hwangsan)",
+     "Yi Seong-gye",
+     "enemy commander Ajibaldo (아지발도)"
+    ],
+    "identifies": "(A), whom Yi Seong-gye defeated at Hwangsan by killing Ajibaldo, is the 왜구 (Japanese pirates).",
+    "correct": "Under King Chang (1389), Goryeo sent Bak Wi (박위) to attack Tsushima, the pirates' base.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Moving the capital to Ganghwa Island to resist was the response to the Mongol invasions.",
+      "belongsTo": "Mongols (몽골)"
+     },
+     {
+      "n": 3,
+      "why": "Sending Seo Hui to negotiate with Xiao Sunning was the response to the Khitan invasion.",
+      "belongsTo": "Khitan (거란)"
+     },
+     {
+      "n": 4,
+      "why": "Setting up the 대장도감 (Tripitaka Directorate) to print the Tripitaka Koreana was the response to the Mongol invasions.",
+      "belongsTo": "Mongols (몽골)"
+     },
+     {
+      "n": 5,
+      "why": "Planning the Liaodong expedition against the establishment of 철령위 (Cheollyeong Commandery) was a response to Ming.",
+      "belongsTo": "Ming (명)"
+     }
+    ],
+    "point": "Japanese pirates: Choe Yeong at Hongsan, Choe Mu-seon at Jinpo, Yi Seong-gye at Hwangsan, Bak Wi's Tsushima expedition."
+   }
+  },
+  "14": {
+   "era": "고려",
+   "ko": {
+    "clues": [
+     "외국인들의 이야기를 시대순으로",
+     "1부 호승 마라난타",
+     "3부 여진 출신 이지란, 새 왕조 개창"
+    ],
+    "identifies": "(가)에는 백제의 불교 전래(4세기)와 조선 건국(14세기 말) 사이에 활동한 외국인이 들어가야 한다.",
+    "correct": "후주 출신 쌍기는 고려 광종 때(958) 과거 제도 실시를 건의하여 시대 순서에 맞는다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "일본군 장수 사야가가 귀화해 김충선이 된 것은 임진왜란 때로 3부보다 뒤이다.",
+      "belongsTo": "조선 선조(임진왜란)"
+     },
+     {
+      "n": 3,
+      "why": "아펜젤러가 배재학당을 세운 것은 1885년 개항기로 3부보다 뒤이다.",
+      "belongsTo": "개항기"
+     },
+     {
+      "n": 4,
+      "why": "스코필드가 제암리 사건을 알린 것은 1919년 일제 강점기로 3부보다 뒤이다.",
+      "belongsTo": "일제 강점기"
+     },
+     {
+      "n": 5,
+      "why": "벨테브레이(박연)가 훈련도감에서 화포 제작에 참여한 것은 조선 인조 때로 3부보다 뒤이다.",
+      "belongsTo": "조선 후기"
+     }
+    ],
+    "point": "마라난타(백제 침류왕) → 쌍기(고려 광종) → 이지란(조선 건국) → 김충선(임진왜란) → 벨테브레이(인조) → 아펜젤러·베델·스코필드."
+   },
+   "en": {
+    "clues": [
+     "stories of foreigners in chronological order",
+     "Part 1: the foreign monk Marananta",
+     "Part 3: Yi Ji-ran of Jurchen origin helped found a new dynasty"
+    ],
+    "identifies": "(A) must be a foreigner active between Baekje's reception of Buddhism (4th century) and the founding of Joseon (late 14th century).",
+    "correct": "Ssanggi (쌍기) from Later Zhou proposed the civil service examination under King Gwangjong of Goryeo (958), which fits the sequence.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Japanese general Sayaka naturalising as Kim Chung-seon was during the Imjin War, after Part 3.",
+      "belongsTo": "King Seonjo (Imjin War)"
+     },
+     {
+      "n": 3,
+      "why": "Appenzeller founding Paichai Academy (배재학당) was in 1885, in the port-opening era, after Part 3.",
+      "belongsTo": "Port-opening era (개항기)"
+     },
+     {
+      "n": 4,
+      "why": "Schofield exposing the Jeam-ri massacre was in 1919 under Japanese rule, after Part 3.",
+      "belongsTo": "Japanese occupation (일제 강점기)"
+     },
+     {
+      "n": 5,
+      "why": "Weltevree (Bak Yeon) making cannons at the 훈련도감 (Military Training Command) was under King Injo of Joseon, after Part 3.",
+      "belongsTo": "Late Joseon (조선 후기)"
+     }
+    ],
+    "point": "Marananta (Baekje) → Ssanggi (Gwangjong) → Yi Ji-ran (Joseon founding) → Kim Chung-seon (Imjin War) → Weltevree (Injo) → Appenzeller, Bethell, Schofield."
+   }
+  },
+  "15": {
+   "era": "고려",
+   "ko": {
+    "clues": [
+     "개경에서 팔관회",
+     "송의 상인",
+     "동여진, 탐라 등에서 특산물을 바침"
+    ],
+    "identifies": "개경에서 팔관회가 열리고 송 상인·여진·탐라가 축하 의례에 참여한 시기는 고려이다.",
+    "correct": "고려는 개경 등에 관영 상점인 서적점·다점·주점 등을 두어 운영하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "초량 왜관에서 일본과 교역한 것은 조선 후기이다.",
+      "belongsTo": "조선 후기"
+     },
+     {
+      "n": 2,
+      "why": "시장을 감독하는 동시전을 설치한 것은 신라 지증왕 때이다.",
+      "belongsTo": "신라"
+     },
+     {
+      "n": 3,
+      "why": "당백전을 주조한 것은 흥선 대원군 집권기이다.",
+      "belongsTo": "흥선 대원군"
+     },
+     {
+      "n": 5,
+      "why": "고추·인삼 등 상품 작물을 재배한 것은 조선 후기이다.",
+      "belongsTo": "조선 후기"
+     }
+    ],
+    "point": "고려: 팔관회·벽란도·관영 상점(다점·주점), 신라: 동시전, 조선 후기: 왜관·상품 작물."
+   },
+   "en": {
+    "clues": [
+     "팔관회 (Palgwanhoe festival) in Gaegyeong",
+     "Song merchants",
+     "Eastern Jurchen and Tamna presented local products"
+    ],
+    "identifies": "A Palgwanhoe in Gaegyeong attended by Song merchants, Jurchen and Tamna envoys points to Goryeo (고려).",
+    "correct": "Goryeo ran government shops such as bookshops, 다점 (tea houses) and 주점 (taverns) in Gaegyeong and elsewhere.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Trading with Japan at the Choryang 왜관 (Japanese trading post) was late Joseon.",
+      "belongsTo": "Late Joseon (조선 후기)"
+     },
+     {
+      "n": 2,
+      "why": "Setting up the 동시전 (Dongsijeon, market supervision office) was under King Jijeung of Silla.",
+      "belongsTo": "Silla (신라)"
+     },
+     {
+      "n": 3,
+      "why": "Minting the 당백전 (Dangbaekjeon, 100-value coin) was under the Heungseon Daewongun.",
+      "belongsTo": "Heungseon Daewongun (흥선 대원군)"
+     },
+     {
+      "n": 5,
+      "why": "Growing cash crops such as chili peppers and ginseng was late Joseon.",
+      "belongsTo": "Late Joseon (조선 후기)"
+     }
+    ],
+    "point": "Goryeo: Palgwanhoe, Byeokrando, government tea houses and taverns; Silla: Dongsijeon; late Joseon: Japanese trading post, cash crops."
+   }
+  },
+  "16": {
+   "era": "고려",
+   "ko": {
+    "clues": [
+     "진각국사",
+     "보조국사 지눌의 제자",
+     "수선사의 제2대 사주",
+     "사마시에 합격"
+    ],
+    "identifies": "지눌의 제자로 수선사의 제2대 사주가 된 진각국사는 혜심이다.",
+    "correct": "혜심은 선문염송집을 편찬하고 유교와 불교가 다르지 않다는 유불 일치설을 주장하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "인도를 순례하고 왕오천축국전을 남긴 것은 신라 승려 혜초이다.",
+      "belongsTo": "혜초"
+     },
+     {
+      "n": 3,
+      "why": "해동고승전을 저술한 것은 고려 고종 때의 각훈이다.",
+      "belongsTo": "각훈"
+     },
+     {
+      "n": 4,
+      "why": "보현십원가를 지어 불교 교리를 쉽게 전한 것은 고려 광종 때의 균여이다.",
+      "belongsTo": "균여"
+     },
+     {
+      "n": 5,
+      "why": "교관겸수를 제시한 것은 해동 천태종을 개창한 의천이다.",
+      "belongsTo": "의천"
+     }
+    ],
+    "point": "지눌: 정혜쌍수·돈오점수, 혜심: 유불 일치설·선문염송집, 의천: 교관겸수."
+   },
+   "en": {
+    "clues": [
+     "National Preceptor Jingak (진각국사)",
+     "disciple of National Preceptor Bojo Jinul",
+     "second head of 수선사 (Suseonsa)",
+     "had passed the 사마시 (samasi, lower civil exam)"
+    ],
+    "identifies": "National Preceptor Jingak, Jinul's disciple and second head of Suseonsa, is Hyesim (혜심).",
+    "correct": "Hyesim compiled the 선문염송집 (Seonmun yeomsongjip) and argued 유불 일치설 (the unity of Confucianism and Buddhism).",
+    "options": [
+     {
+      "n": 1,
+      "why": "Travelling through India and leaving the 왕오천축국전 (Memoir of a Pilgrimage to the Five Kingdoms of India) was the Silla monk Hyecho.",
+      "belongsTo": "Hyecho (혜초)"
+     },
+     {
+      "n": 3,
+      "why": "Writing the 해동고승전 (Lives of Eminent Korean Monks) was Gakhun under King Gojong of Goryeo.",
+      "belongsTo": "Gakhun (각훈)"
+     },
+     {
+      "n": 4,
+      "why": "Composing the 보현십원가 (Ten Vows of Samantabhadra songs) to make doctrine easy to grasp was Gyunyeo under King Gwangjong.",
+      "belongsTo": "Gyunyeo (균여)"
+     },
+     {
+      "n": 5,
+      "why": "Proposing 교관겸수 (combined study of doctrine and meditation) was Uicheon, founder of the Haedong Cheontae school.",
+      "belongsTo": "Uicheon (의천)"
+     }
+    ],
+    "point": "Jinul: joint practice of samadhi and prajna, sudden enlightenment and gradual cultivation; Hyesim: unity of Confucianism and Buddhism; Uicheon: gyogwan gyeomsu."
+   }
+  },
+  "17": {
+   "era": "고려",
+   "ko": {
+    "clues": [
+     "권문세족이 도평의사사를 장악",
+     "발립",
+     "요선철릭",
+     "천산대렵도"
+    ],
+    "identifies": "권문세족이 도평의사사를 장악하고 발립·철릭 등 몽골풍이 유행한 시기는 원 간섭기이다.",
+    "correct": "원 간섭기에는 원에 보낼 매를 기르고 훈련시키는 응방이 설치·운영되었다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "최충이 9재 학당을 설립한 것은 고려 문종 때로 원 간섭기 이전이다.",
+      "belongsTo": "고려 문종"
+     },
+     {
+      "n": 2,
+      "why": "서얼이 청요직 진출을 요구하는 통청 운동을 전개한 것은 조선 후기이다.",
+      "belongsTo": "조선 후기"
+     },
+     {
+      "n": 4,
+      "why": "구황촬요가 간행된 것은 조선 명종 때이다.",
+      "belongsTo": "조선 명종"
+     },
+     {
+      "n": 5,
+      "why": "비변사가 국방 문제를 논의하기 위해 신설된 것은 조선 중종 때이다.",
+      "belongsTo": "조선 중종"
+     }
+    ],
+    "point": "원 간섭기: 권문세족·도평의사사·몽골풍(발립·철릭·변발)·응방·공녀."
+   },
+   "en": {
+    "clues": [
+     "the 권문세족 (gwonmun sejok, powerful families) dominated the 도평의사사 (Privy Council)",
+     "발립 (ballip, Mongol-style hat)",
+     "요선철릭 (yoseon cheollik, pleated Mongol robe)",
+     "천산대렵도 (Great Hunt in the Tianshan)"
+    ],
+    "identifies": "The period when powerful families dominated the Dopyeong Uisasa and Mongol styles such as the ballip and cheollik were in fashion is the period of Yuan interference (원 간섭기).",
+    "correct": "During Yuan interference, the 응방 (Eungbang, falconry office) raised and trained falcons to send to the Yuan.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Choe Chung founding the 9재 학당 (Nine-Course Academy) was under King Munjong, before Yuan interference.",
+      "belongsTo": "King Munjong of Goryeo (문종)"
+     },
+     {
+      "n": 2,
+      "why": "The 서얼 (seoeol, secondary sons) movement for access to elite posts was late Joseon.",
+      "belongsTo": "Late Joseon (조선 후기)"
+     },
+     {
+      "n": 4,
+      "why": "Publishing the 구황촬요 (Essentials of Famine Relief) was under King Myeongjong of Joseon.",
+      "belongsTo": "King Myeongjong of Joseon (명종)"
+     },
+     {
+      "n": 5,
+      "why": "Creating the 비변사 (Bibyeonsa, Border Defence Council) to discuss defence was under King Jungjong of Joseon.",
+      "belongsTo": "King Jungjong of Joseon (중종)"
+     }
+    ],
+    "point": "Yuan interference: powerful families, Dopyeong Uisasa, Mongol fashions (ballip, cheollik, braided hair), the falconry office, tribute women."
+   }
+  },
+  "18": {
+   "era": "고려",
+   "ko": {
+    "clues": [
+     "예천 개심사지 오층석탑",
+     "거란의 침입에 대비해 편성된 광군(光軍)",
+     "향도(香徒)"
+    ],
+    "identifies": "거란 침입에 대비한 광군과 신앙 공동체 향도가 등장하는 (가) 시대는 고려이다.",
+    "correct": "①은 고려 시대에 조성된 거대한 석불인 논산 관촉사 석조 미륵보살 입상이다.",
+    "options": [
+     {
+      "n": 2,
+      "why": "②는 푸른 녹이 슨 고리 달린 청동 유물로, 고려 시대의 문화유산이 아니다."
+     },
+     {
+      "n": 3,
+      "why": "③은 나뭇가지 모양 장식이 달린 신라의 금관이다.",
+      "belongsTo": "신라"
+     },
+     {
+      "n": 4,
+      "why": "④는 조선 후기의 백자 달항아리이다.",
+      "belongsTo": "조선 후기"
+     },
+     {
+      "n": 5,
+      "why": "⑤는 공주 무령왕릉에서 출토된 백제의 석수(진묘수)이다.",
+      "belongsTo": "백제"
+     }
+    ],
+    "point": "광군·향도는 고려, 고려 초 거대 석불(관촉사 미륵보살 입상), 금관은 신라, 달항아리는 조선 후기이다."
+   },
+   "en": {
+    "clues": [
+     "five-storey stone pagoda at the Gaesimsa temple site, Yecheon",
+     "광군 (Gwanggun, army raised against Khitan invasion)",
+     "향도 (hyangdo, Buddhist community association)"
+    ],
+    "identifies": "Era (A), with the Gwanggun raised against the Khitan and the hyangdo faith communities, is Goryeo (고려).",
+    "correct": "Option 1 is the colossal stone Maitreya Bodhisattva statue at Gwanchoksa, Nonsan, made in the Goryeo period.",
+    "options": [
+     {
+      "n": 2,
+      "why": "Option 2 is a green-patinated bronze object with a ring, not a Goryeo heritage item."
+     },
+     {
+      "n": 3,
+      "why": "Option 3 is a Silla gold crown with branch-shaped uprights.",
+      "belongsTo": "Silla (신라)"
+     },
+     {
+      "n": 4,
+      "why": "Option 4 is a late-Joseon white porcelain 달항아리 (moon jar).",
+      "belongsTo": "Late Joseon (조선 후기)"
+     },
+     {
+      "n": 5,
+      "why": "Option 5 is the Baekje stone guardian beast (진묘수) from the tomb of King Muryeong in Gongju.",
+      "belongsTo": "Baekje (백제)"
+     }
+    ],
+    "point": "Gwanggun and hyangdo mean Goryeo, known for colossal early stone Buddhas (Gwanchoksa); gold crowns are Silla; moon jars are late Joseon."
+   }
+  },
+  "19": {
+   "era": "조선 전기",
+   "ko": {
+    "clues": [
+     "주례의 6전 체제를 참조",
+     "조선경국전",
+     "재상 중심의 정치"
+    ],
+    "identifies": "조선경국전을 저술하고 재상 중심 정치를 강조한 '나'는 정도전이다.",
+    "correct": "정도전은 한양 천도 후 왕명을 받아 경복궁 건립을 주도하고 궁궐 전각의 이름을 지었다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "계유정난을 계기로 정권을 장악한 것은 수양 대군(세조) 세력이다.",
+      "belongsTo": "수양 대군"
+     },
+     {
+      "n": 3,
+      "why": "최초의 서원인 백운동 서원을 세운 것은 주세붕이다.",
+      "belongsTo": "주세붕"
+     },
+     {
+      "n": 4,
+      "why": "일본에 다녀와서 해동제국기를 편찬한 것은 신숙주이다.",
+      "belongsTo": "신숙주"
+     },
+     {
+      "n": 5,
+      "why": "기축봉사를 올려 명에 대한 의리를 내세운 것은 송시열이다.",
+      "belongsTo": "송시열"
+     }
+    ],
+    "point": "정도전: 조선경국전·불씨잡변·재상 중심 정치·한양 도성과 경복궁 설계."
+   },
+   "en": {
+    "clues": [
+     "modelled on the six-code structure of the Rites of Zhou (주례)",
+     "조선경국전 (Joseon Gyeonggukjeon, Code of Administration)",
+     "government centred on the chief ministers"
+    ],
+    "identifies": "\"I\", who wrote the Joseon Gyeonggukjeon and stressed minister-centred government, is Jeong Do-jeon (정도전).",
+    "correct": "After the move to Hanyang, Jeong Do-jeon led the construction of Gyeongbokgung by royal order and named its halls.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Seizing power through the 계유정난 (Gyeyu coup) was Grand Prince Suyang (Sejo) and his faction.",
+      "belongsTo": "Grand Prince Suyang (수양 대군)"
+     },
+     {
+      "n": 3,
+      "why": "Founding Baegundong, the first 서원 (seowon, private academy), was Ju Se-bung.",
+      "belongsTo": "Ju Se-bung (주세붕)"
+     },
+     {
+      "n": 4,
+      "why": "Compiling the 해동제국기 (Records of the Countries to the East) after visiting Japan was Sin Suk-ju.",
+      "belongsTo": "Sin Suk-ju (신숙주)"
+     },
+     {
+      "n": 5,
+      "why": "Submitting the 기축봉사 (Gichuk memorial) proclaiming loyalty to Ming was Song Si-yeol.",
+      "belongsTo": "Song Si-yeol (송시열)"
+     }
+    ],
+    "point": "Jeong Do-jeon: Joseon Gyeonggukjeon, Bulssi japbyeon, minister-centred government, design of Hanyang and Gyeongbokgung."
+   }
+  },
+  "20": {
+   "era": "조선 전기",
+   "ko": {
+    "clues": [
+     "정인지 등에게 용비어천가 찬술",
+     "박연에게 편경 제작",
+     "국가 제례 음악 완비"
+    ],
+    "identifies": "용비어천가를 짓게 하고 박연에게 아악을 정비하게 한 왕은 세종이다.",
+    "correct": "어영청은 인조 때 설치되어 효종 때 북벌의 중심이 된 군영이므로 세종 재위 시기의 모습이 아니다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "농사직설은 세종 때 편찬된 농서이므로 세종 재위 시기의 모습이다.",
+      "belongsTo": "세종"
+     },
+     {
+      "n": 2,
+      "why": "칠정산 외편은 세종 때 편찬된 역법서이므로 세종 재위 시기의 모습이다.",
+      "belongsTo": "세종"
+     },
+     {
+      "n": 4,
+      "why": "집현전은 세종 때 학문 연구 기관으로 확대·개편되었으므로 세종 재위 시기의 모습이다.",
+      "belongsTo": "세종"
+     },
+     {
+      "n": 5,
+      "why": "갑인자는 세종 때 주자소에서 주조된 금속 활자이므로 세종 재위 시기의 모습이다.",
+      "belongsTo": "세종"
+     }
+    ],
+    "point": "세종: 집현전·훈민정음·농사직설·칠정산·갑인자·용비어천가·박연의 아악, 어영청은 인조·효종 대 군영이다."
+   },
+   "en": {
+    "clues": [
+     "ordered Jeong In-ji and others to compose the 용비어천가 (Songs of the Dragons Flying to Heaven)",
+     "ordered Bak Yeon to make the 편경 (pyeongyeong, stone chimes)",
+     "ritual music for state ceremonies completed"
+    ],
+    "identifies": "The king who commissioned the Yongbieocheonga and had Bak Yeon reorganise court ritual music is King Sejong (세종).",
+    "correct": "The 어영청 (Eoyeongcheong, Royal Guards Command) was created under King Injo and became the core of Hyojong's northern campaign plans, so it was not seen in Sejong's reign.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 농사직설 (Straight Talk on Farming) was compiled under Sejong, so this fits his reign.",
+      "belongsTo": "King Sejong (세종)"
+     },
+     {
+      "n": 2,
+      "why": "The 칠정산 외편 (Chiljeongsan, outer volume — calendrical calculations) was compiled under Sejong, so this fits his reign.",
+      "belongsTo": "King Sejong (세종)"
+     },
+     {
+      "n": 4,
+      "why": "The 집현전 (Hall of Worthies) was expanded as a research institute under Sejong, so this fits his reign.",
+      "belongsTo": "King Sejong (세종)"
+     },
+     {
+      "n": 5,
+      "why": "The 갑인자 (Gabinja metal type) was cast at the 주자소 (type foundry) under Sejong, so this fits his reign.",
+      "belongsTo": "King Sejong (세종)"
+     }
+    ],
+    "point": "Sejong: Hall of Worthies, Hunminjeongeum, Nongsa jikseol, Chiljeongsan, Gabinja, Yongbieocheonga, Bak Yeon's ritual music; the Eoyeongcheong is an Injo–Hyojong era army camp."
+   }
+  },
+  "21": {
+   "era": "조선 전기",
+   "ko": {
+    "clues": [
+     "선왕을 항우에 비유하는 글",
+     "김종직을 부관참시",
+     "김일손 등을 능지처사"
+    ],
+    "identifies": "김종직의 조의제문을 문제 삼아 김일손 등을 처형한 사건은 연산군 때의 무오사화(1498)이다.",
+    "correct": "무오사화(1498)는 경국대전 반포(1485)와 중종반정(1506) 사이인 (나) 시기에 일어났다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "(가)는 이시애의 난(1467)과 경국대전 반포(1485) 사이로 세조 말~성종 초에 해당한다."
+     },
+     {
+      "n": 3,
+      "why": "(다)는 중종반정(1506)과 을사사화(1545) 사이로 기묘사화(1519) 등이 일어난 시기이다."
+     },
+     {
+      "n": 4,
+      "why": "(라)는 을사사화(1545)와 인조반정(1623) 사이로 임진왜란 등이 일어난 시기이다."
+     },
+     {
+      "n": 5,
+      "why": "(마)는 인조반정(1623)과 기해예송(1659) 사이로 정묘·병자호란 등이 일어난 시기이다."
+     }
+    ],
+    "point": "4대 사화: 무오(1498, 연산군·조의제문) → 갑자(1504) → 기묘(1519, 중종·조광조) → 을사(1545, 명종)."
+   },
+   "en": {
+    "clues": [
+     "a text likening the late king to Xiang Yu (항우)",
+     "Kim Jong-jik's corpse was exhumed and beheaded (부관참시)",
+     "Kim Il-son and others executed by slow slicing"
+    ],
+    "identifies": "The purge that executed Kim Il-son and others over Kim Jong-jik's 조의제문 (Lament for the Righteous Emperor) is the 무오사화 (Muo literati purge, 1498) under Yeonsangun.",
+    "correct": "The Muo purge (1498) took place in period (B), between the promulgation of the 경국대전 (Gyeongguk daejeon, 1485) and the Jungjong restoration (1506).",
+    "options": [
+     {
+      "n": 1,
+      "why": "(A) lies between Yi Si-ae's revolt (1467) and the Gyeongguk daejeon (1485), from late Sejo to early Seongjong."
+     },
+     {
+      "n": 3,
+      "why": "(C) lies between the Jungjong restoration (1506) and the Eulsa purge (1545), when the Gimyo purge (1519) occurred."
+     },
+     {
+      "n": 4,
+      "why": "(D) lies between the Eulsa purge (1545) and the Injo restoration (1623), when the Imjin War occurred."
+     },
+     {
+      "n": 5,
+      "why": "(E) lies between the Injo restoration (1623) and the Gihae rites controversy (1659), when the Manchu invasions occurred."
+     }
+    ],
+    "point": "Four literati purges: Muo (1498, Yeonsangun, Lament for the Righteous Emperor) → Gapja (1504) → Gimyo (1519, Jungjong, Jo Gwang-jo) → Eulsa (1545, Myeongjong)."
+   }
+  },
+  "22": {
+   "era": "조선 후기",
+   "ko": {
+    "clues": [
+     "광해군 즉위년",
+     "이원익",
+     "선혜청",
+     "경기에 먼저 시험",
+     "방납의 이익이 없어짐"
+    ],
+    "identifies": "광해군 즉위년 이원익의 건의로 선혜청을 두고 경기도에서 먼저 시행한 (가)는 대동법이다.",
+    "correct": "대동법 시행으로 관청에 필요한 물품을 조달하는 공인이 등장하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "수신전과 휼양전을 폐지한 것은 세조 때의 직전법이다.",
+      "belongsTo": "직전법"
+     },
+     {
+      "n": 2,
+      "why": "토지 소유자에게 결작을 징수한 것은 영조 때의 균역법이다.",
+      "belongsTo": "균역법"
+     },
+     {
+      "n": 3,
+      "why": "풍흉에 따라 전세를 차등 부과한 것은 세종 때 공법의 연분 9등법이다.",
+      "belongsTo": "공법(연분 9등법)"
+     },
+     {
+      "n": 4,
+      "why": "과전 지급 대상을 현직 관리로 제한한 것은 세조 때의 직전법이다.",
+      "belongsTo": "직전법"
+     }
+    ],
+    "point": "대동법: 공납을 토지 결수 기준으로 쌀·베·동전으로 징수, 선혜청 관할, 공인 등장."
+   },
+   "en": {
+    "clues": [
+     "the year Gwanghaegun took the throne",
+     "Yi Won-ik",
+     "선혜청 (Seonhyecheong, Agency for Bestowing Benefits)",
+     "trialled first in Gyeonggi",
+     "profits from 방납 (bangnap, tribute proxy payment) disappeared"
+    ],
+    "identifies": "(A), proposed by Yi Won-ik in Gwanghaegun's first year with the Seonhyecheong and tried first in Gyeonggi, is the 대동법 (Daedongbeop, Uniform Land Tax Law).",
+    "correct": "With the Daedong law, 공인 (gongin, tribute merchants) appeared to procure goods needed by government offices.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Abolishing the 수신전 and 휼양전 (lands for widows and orphans of officials) was the 직전법 (Office Land Law) under King Sejo.",
+      "belongsTo": "Jikjeonbeop (직전법)"
+     },
+     {
+      "n": 2,
+      "why": "Levying the 결작 (gyeoljak, land surtax) on landowners was the 균역법 (Equalised Tax Law) under King Yeongjo.",
+      "belongsTo": "Gyunyeokbeop (균역법)"
+     },
+     {
+      "n": 3,
+      "why": "Grading the land tax by harvest quality was the 연분 9등법 (nine-grade harvest system) of Sejong's 공법 (Gongbeop).",
+      "belongsTo": "Gongbeop (공법)"
+     },
+     {
+      "n": 4,
+      "why": "Limiting land grants to serving officials was the 직전법 (Office Land Law) under King Sejo.",
+      "belongsTo": "Jikjeonbeop (직전법)"
+     }
+    ],
+    "point": "Daedong law: tribute collected in rice, cloth or coin by land area, managed by the Seonhyecheong, giving rise to tribute merchants."
+   }
+  },
+  "23": {
+   "era": "조선 후기",
+   "ko": {
+    "clues": [
+     "노량 행궁",
+     "용양봉저정",
+     "한강의 배다리",
+     "아버지의 묘가 있는 현륭원으로 행차"
+    ],
+    "identifies": "아버지 사도 세자의 묘인 현륭원으로 자주 행차하며 한강에 배다리를 놓은 (가) 왕은 정조이다.",
+    "correct": "정조는 왕권 강화를 위해 친위 부대인 장용영을 창설하였다.",
+    "options": [
+     {
+      "n": 2,
+      "why": "북방 지역에 4군 6진을 개척한 것은 세종이다.",
+      "belongsTo": "세종"
+     },
+     {
+      "n": 3,
+      "why": "청과 국경을 정하는 백두산정계비를 세운 것은 숙종 때이다.",
+      "belongsTo": "숙종"
+     },
+     {
+      "n": 4,
+      "why": "문하부 낭사를 분리하여 사간원으로 독립시킨 것은 태종이다.",
+      "belongsTo": "태종"
+     },
+     {
+      "n": 5,
+      "why": "대전회통을 편찬한 것은 흥선 대원군 집권기인 고종 때이다.",
+      "belongsTo": "고종(흥선 대원군)"
+     }
+    ],
+    "point": "정조: 장용영·규장각·초계문신제·수원 화성·현륭원 행차, 대전통편은 정조, 대전회통은 고종 때이다."
+   },
+   "en": {
+    "clues": [
+     "Noryang temporary palace",
+     "Yongyangbongjeojeong pavilion",
+     "pontoon bridge (배다리) over the Han River",
+     "frequent visits to Hyeollyungwon, his father's tomb"
+    ],
+    "identifies": "King (A), who often visited Hyeollyungwon, the tomb of his father Crown Prince Sado, and laid a pontoon bridge over the Han, is King Jeongjo (정조).",
+    "correct": "Jeongjo created the 장용영 (Jangyongyeong, royal guard unit) to strengthen royal authority.",
+    "options": [
+     {
+      "n": 2,
+      "why": "Opening the 4 군 6 진 (Four Commanderies and Six Garrisons) in the north was King Sejong.",
+      "belongsTo": "King Sejong (세종)"
+     },
+     {
+      "n": 3,
+      "why": "Erecting the 백두산정계비 (Baekdusan boundary stele) with Qing was under King Sukjong.",
+      "belongsTo": "King Sukjong (숙종)"
+     },
+     {
+      "n": 4,
+      "why": "Separating the remonstrance officials from the Munhabu as the 사간원 (Office of the Censor-General) was King Taejong.",
+      "belongsTo": "King Taejong (태종)"
+     },
+     {
+      "n": 5,
+      "why": "Compiling the 대전회통 (Daejeon hoetong, comprehensive code) was under King Gojong during the Heungseon Daewongun's rule.",
+      "belongsTo": "King Gojong (Heungseon Daewongun)"
+     }
+    ],
+    "point": "Jeongjo: Jangyongyeong, Gyujanggak, chogye munsin system, Hwaseong Fortress, visits to Hyeollyungwon; Daejeon tongpyeon is Jeongjo, Daejeon hoetong is Gojong."
+   }
+  },
+  "24": {
+   "era": "조선 후기",
+   "ko": {
+    "clues": [
+     "고구마가 들어온 지 30년",
+     "삼남 연해안 고을과 섬 지방부터 심기를 권장",
+     "담배나 수박처럼 두루 퍼짐"
+    ],
+    "identifies": "18세기 일본에서 들어온 고구마의 보급을 건의한 상소이므로 조선 후기의 경제 상황을 묻는다.",
+    "correct": "벽란도가 국제 무역항으로 번성한 것은 고려 시대이므로 조선 후기의 경제 활동이 아니다.",
+    "options": [
+     {
+      "n": 2,
+      "why": "상평통보가 발행되어 전국적으로 유통된 것은 조선 후기이다(옳은 설명).",
+      "belongsTo": "조선 후기"
+     },
+     {
+      "n": 3,
+      "why": "덕대가 물주에게 자금을 받아 광산을 경영한 것은 조선 후기이다(옳은 설명).",
+      "belongsTo": "조선 후기"
+     },
+     {
+      "n": 4,
+      "why": "보부상이 장시를 돌아다니며 상업 활동을 한 것은 조선 후기에 활발하였다(옳은 설명).",
+      "belongsTo": "조선 후기"
+     },
+     {
+      "n": 5,
+      "why": "모내기법 확대로 벼와 보리의 이모작이 성행한 것은 조선 후기이다(옳은 설명).",
+      "belongsTo": "조선 후기"
+     }
+    ],
+    "point": "조선 후기 경제: 모내기법·이모작·상품 작물(고구마·담배)·상평통보·덕대·보부상·장시, 벽란도는 고려이다."
+   },
+   "en": {
+    "clues": [
+     "about 30 years since sweet potatoes arrived",
+     "encourage planting first in the coastal districts and islands of the three southern provinces",
+     "will spread like tobacco and watermelon"
+    ],
+    "identifies": "A memorial urging the spread of sweet potatoes, introduced from Japan in the 18th century, asks about the economy of late Joseon (조선 후기).",
+    "correct": "Byeokrando (벽란도) flourishing as an international trade port belongs to Goryeo, so it is not a late-Joseon economic activity.",
+    "options": [
+     {
+      "n": 2,
+      "why": "The 상평통보 (Sangpyeong Tongbo coin) being issued and circulating nationwide was late Joseon (a correct statement).",
+      "belongsTo": "Late Joseon (조선 후기)"
+     },
+     {
+      "n": 3,
+      "why": "The 덕대 (deokdae, mine operators) running mines with capital from 물주 (mulju, investors) was late Joseon (a correct statement).",
+      "belongsTo": "Late Joseon (조선 후기)"
+     },
+     {
+      "n": 4,
+      "why": "The 보부상 (bobusang, peddlers) travelling between periodic markets was active in late Joseon (a correct statement).",
+      "belongsTo": "Late Joseon (조선 후기)"
+     },
+     {
+      "n": 5,
+      "why": "Rice–barley double cropping spreading with transplanting (모내기법) was late Joseon (a correct statement).",
+      "belongsTo": "Late Joseon (조선 후기)"
+     }
+    ],
+    "point": "Late-Joseon economy: transplanting, double cropping, cash crops (sweet potato, tobacco), Sangpyeong Tongbo, deokdae, bobusang, periodic markets; Byeokrando is Goryeo."
+   }
+  },
+  "25": {
+   "era": "조선 후기",
+   "ko": {
+    "clues": [
+     "겸재",
+     "금강내산총도(1711)",
+     "금강전도(1734)",
+     "진경산수화의 대표적인 화가"
+    ],
+    "identifies": "겸재라는 호를 쓰고 금강전도를 그린 진경산수화의 대가는 정선이다.",
+    "correct": "③은 비 갠 뒤의 인왕산을 그린 정선의 인왕제색도이다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "①은 안평 대군의 꿈을 그린 안견의 몽유도원도이다.",
+      "belongsTo": "안견(조선 전기)"
+     },
+     {
+      "n": 2,
+      "why": "②는 제주 유배 중 그린 김정희의 세한도이다.",
+      "belongsTo": "김정희"
+     },
+     {
+      "n": 4,
+      "why": "④는 서양화법의 음영을 활용한 강세황의 영통동구도(송도기행첩)이다.",
+      "belongsTo": "강세황"
+     },
+     {
+      "n": 5,
+      "why": "⑤는 집과 나무를 담은 두루마리 산수화로, 정선의 진경산수화가 아니다."
+     }
+    ],
+    "point": "정선: 인왕제색도·금강전도, 안견: 몽유도원도, 김정희: 세한도, 강세황: 영통동구도."
+   },
+   "en": {
+    "clues": [
+     "Gyeomjae (겸재, pen name)",
+     "Geumgang naesan chongdo (1711)",
+     "Geumgang jeondo (1734)",
+     "leading painter of 진경산수화 (true-view landscape painting)"
+    ],
+    "identifies": "The master of true-view landscape who used the pen name Gyeomjae and painted the Geumgang jeondo is Jeong Seon (정선).",
+    "correct": "Option 3 is Jeong Seon's 인왕제색도 (Inwang jesaekdo, Clearing after Rain on Mount Inwang).",
+    "options": [
+     {
+      "n": 1,
+      "why": "Option 1 is An Gyeon's 몽유도원도 (Dream Journey to the Peach Blossom Land), painting Grand Prince Anpyeong's dream.",
+      "belongsTo": "An Gyeon (early Joseon)"
+     },
+     {
+      "n": 2,
+      "why": "Option 2 is Kim Jeong-hui's 세한도 (Sehando, Winter Scene), painted in exile on Jeju.",
+      "belongsTo": "Kim Jeong-hui (김정희)"
+     },
+     {
+      "n": 4,
+      "why": "Option 4 is Kang Se-hwang's 영통동구도 (Entrance to Yeongtong-dong) from the Songdo album, using Western-style shading.",
+      "belongsTo": "Kang Se-hwang (강세황)"
+     },
+     {
+      "n": 5,
+      "why": "Option 5 is a handscroll landscape of a house among trees, not one of Jeong Seon's true-view landscapes."
+     }
+    ],
+    "point": "Jeong Seon: Inwang jesaekdo, Geumgang jeondo; An Gyeon: Mongyu dowondo; Kim Jeong-hui: Sehando; Kang Se-hwang: Yeongtong donggu."
+   }
+  },
+  "26": {
+   "era": "조선 후기",
+   "ko": {
+    "clues": [
+     "강화 도령",
+     "강화도행렬도",
+     "안동 김씨인 순원왕후의 명으로 왕위에 오름"
+    ],
+    "identifies": "강화 도령으로 불리며 순원왕후의 명으로 즉위한 (가) 왕은 철종이다.",
+    "correct": "철종 때 임술 농민 봉기(1862)가 일어나자 삼정의 문란을 바로잡기 위해 삼정이정청이 설치되었다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "윤지충 등이 처형된 신해박해(1791)는 정조 때의 일이다.",
+      "belongsTo": "정조"
+     },
+     {
+      "n": 2,
+      "why": "명의 요청으로 강홍립 부대를 파견한 것은 광해군 때이다.",
+      "belongsTo": "광해군"
+     },
+     {
+      "n": 3,
+      "why": "경신환국 등 여러 차례 환국이 일어난 것은 숙종 때이다.",
+      "belongsTo": "숙종"
+     },
+     {
+      "n": 4,
+      "why": "성균관 입구에 탕평비를 세운 것은 영조이다.",
+      "belongsTo": "영조"
+     }
+    ],
+    "point": "강화 도령·순원왕후 수렴청정·임술 농민 봉기·삼정이정청은 철종이다."
+   },
+   "en": {
+    "clues": [
+     "'Ganghwa doryeong' (the Ganghwa lad)",
+     "강화도행렬도 (Ganghwa procession painting)",
+     "enthroned by order of Queen Sunwon of the Andong Kim clan"
+    ],
+    "identifies": "The king (가), called the Ganghwa lad and enthroned by order of Queen Sunwon, is 철종 (King Cheoljong).",
+    "correct": "Under Cheoljong, after the 임술 농민 봉기 (Imsul peasant uprising, 1862), the 삼정이정청 (Office for Rectifying the Three Administrations) was set up to fix the corruption of the 삼정 (three revenue systems).",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 신해박해 (Sinhae persecution, 1791), in which Yun Ji-chung and others were executed, happened under King Jeongjo.",
+      "belongsTo": "Jeongjo (정조)"
+     },
+     {
+      "n": 2,
+      "why": "Sending Gang Hong-rip's troops at Ming's request happened under Gwanghaegun.",
+      "belongsTo": "Gwanghaegun (광해군)"
+     },
+     {
+      "n": 3,
+      "why": "Repeated 환국 (hwanguk, sudden changes of ruling faction) such as the 경신환국 occurred under King Sukjong.",
+      "belongsTo": "Sukjong (숙종)"
+     },
+     {
+      "n": 4,
+      "why": "The 탕평비 (Tangpyeong stele) warning against factionalism was erected by King Yeongjo.",
+      "belongsTo": "Yeongjo (영조)"
+     }
+    ],
+    "point": "Ganghwa lad, Queen Sunwon's regency, the Imsul uprising and the 삼정이정청 all mean King Cheoljong."
+   }
+  },
+  "27": {
+   "era": "조선 전기",
+   "ko": {
+    "clues": [
+     "격몽요결",
+     "성리학을 배우는 학도들을 위해 저술",
+     "해주 향약"
+    ],
+    "identifies": "『격몽요결』을 저술하고 해주 향약을 시행한 '이 인물'은 율곡 이이이다.",
+    "correct": "이이는 군주가 수양해야 할 덕목을 정리한 『성학집요』를 지어 선조에게 바쳤다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "기대승과 사단칠정 논쟁을 벌인 인물은 이황이다.",
+      "belongsTo": "이황"
+     },
+     {
+      "n": 2,
+      "why": "최초로 100리 척을 사용해 동국지도를 만든 인물은 정상기이다.",
+      "belongsTo": "정상기"
+     },
+     {
+      "n": 3,
+      "why": "양명학을 체계화하여 강화학파를 형성한 인물은 정제두이다.",
+      "belongsTo": "정제두"
+     },
+     {
+      "n": 5,
+      "why": "형정 지침서 『흠흠신서』를 저술한 인물은 정약용이다.",
+      "belongsTo": "정약용"
+     }
+    ],
+    "point": "이이는 『성학집요』·『격몽요결』·해주 향약, 이황은 『성학십도』·예안 향약·사단칠정 논쟁이다."
+   },
+   "en": {
+    "clues": [
+     "격몽요결 (Gyeongmong yogyeol)",
+     "written for students of Neo-Confucianism",
+     "해주 향약 (Haeju community compact)"
+    ],
+    "identifies": "The person who wrote the 『격몽요결』 and implemented the Haeju community compact is 이이 (Yi I, Yulgok).",
+    "correct": "Yi I wrote the 『성학집요』 (Seonghak jibyo, Essentials of the Sages' Learning), setting out the virtues a ruler must cultivate, and presented it to King Seonjo.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 사단칠정 논쟁 (Four-Seven debate) with Gi Dae-seung was conducted by Yi Hwang.",
+      "belongsTo": "Yi Hwang (이황)"
+     },
+     {
+      "n": 2,
+      "why": "The 동국지도 (Dongguk jido) made with the first 100-ri scale was by Jeong Sang-gi.",
+      "belongsTo": "Jeong Sang-gi (정상기)"
+     },
+     {
+      "n": 3,
+      "why": "Systematizing 양명학 (Yangming learning) and forming the Ganghwa school was Jeong Je-du.",
+      "belongsTo": "Jeong Je-du (정제두)"
+     },
+     {
+      "n": 5,
+      "why": "The 『흠흠신서』 (Heumheum sinseo), a guide to criminal justice for local officials, was written by Jeong Yak-yong.",
+      "belongsTo": "Jeong Yak-yong (정약용)"
+     }
+    ],
+    "point": "Yi I: 『성학집요』, 『격몽요결』, Haeju compact; Yi Hwang: 『성학십도』, Yean compact, Four-Seven debate."
+   }
+  },
+  "28": {
+   "era": "개항기",
+   "ko": {
+    "clues": [
+     "남연군방",
+     "서양 오랑캐들이 덕산의 묘지에 침입하여 훼손한 변고"
+    ],
+    "identifies": "서양인이 덕산의 남연군 묘를 훼손한 '변고'는 오페르트 도굴 사건(1868)이다.",
+    "correct": "오페르트 도굴 사건 이후 신미양요(1871)를 겪은 흥선 대원군은 전국에 척화비를 세웠다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "제너럴 셔먼호 사건은 1866년으로 오페르트 도굴 사건 이전이다.",
+      "belongsTo": "1866년"
+     },
+     {
+      "n": 2,
+      "why": "홍경래의 난은 1811년 순조 때의 일이다.",
+      "belongsTo": "순조"
+     },
+     {
+      "n": 3,
+      "why": "프랑스군이 외규장각 도서를 약탈한 병인양요는 1866년으로 사건 이전이다.",
+      "belongsTo": "병인양요(1866)"
+     },
+     {
+      "n": 5,
+      "why": "황사영 백서 사건은 1801년 신유박해 때의 일이다.",
+      "belongsTo": "순조(신유박해)"
+     }
+    ],
+    "point": "제너럴 셔먼호·병인양요(1866) → 오페르트 도굴(1868) → 신미양요·척화비(1871) 순서이다."
+   },
+   "en": {
+    "clues": [
+     "Namyeon-gun's household",
+     "the 변고 (incident) in which Western barbarians broke into and damaged the tomb at Deoksan"
+    ],
+    "identifies": "The incident in which Westerners desecrated Prince Namyeon's tomb at Deoksan is the 오페르트 도굴 사건 (Oppert grave-robbing incident, 1868).",
+    "correct": "After the Oppert incident and the 신미양요 (U.S. expedition, 1871), Heungseon Daewongun had 척화비 (anti-foreign steles) erected throughout the country.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The General Sherman incident (1866) came before the Oppert incident.",
+      "belongsTo": "1866"
+     },
+     {
+      "n": 2,
+      "why": "Hong Gyeong-rae's rebellion took place in 1811 under King Sunjo.",
+      "belongsTo": "Sunjo (순조)"
+     },
+     {
+      "n": 3,
+      "why": "The French looting of the Oegyujanggak books was the 병인양요 (1866), before the incident.",
+      "belongsTo": "Byeonginyangyo (1866)"
+     },
+     {
+      "n": 5,
+      "why": "Hwang Sa-yeong's silk letter dates to the 신유박해 (Sinyu persecution, 1801).",
+      "belongsTo": "Sunjo (Sinyu persecution)"
+     }
+    ],
+    "point": "General Sherman & French expedition (1866) → Oppert incident (1868) → U.S. expedition & 척화비 (1871)."
+   }
+  },
+  "29": {
+   "era": "개항기",
+   "ko": {
+    "clues": [
+     "계유상소 – 서원 철폐 반대",
+     "지부복궐척화의소 – 강화도 조약 비판",
+     "청토역복의제소 – 단발령 거부"
+    ],
+    "identifies": "서원 철폐 반대, 도끼를 지니고 올린 강화도 조약 반대 상소, 단발령 거부 상소를 올린 (가)는 최익현이다.",
+    "correct": "최익현은 을사늑약(1905)에 반대하여 1906년 전라도 태인에서 의병을 일으켰다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "해조신문은 연해주 블라디보스토크의 한인들이 발간한 신문이다.",
+      "belongsTo": "연해주 한인 사회"
+     },
+     {
+      "n": 2,
+      "why": "파리 장서 운동은 곽종석·김창숙 등 유림이 주도하였다.",
+      "belongsTo": "곽종석·김창숙"
+     },
+     {
+      "n": 4,
+      "why": "『사민필지』를 한글로 저술한 인물은 헐버트이다.",
+      "belongsTo": "헐버트"
+     },
+     {
+      "n": 5,
+      "why": "북간도에 서전서숙을 세운 인물은 이상설이다.",
+      "belongsTo": "이상설"
+     }
+    ],
+    "point": "최익현: 왜양일체론·지부복궐척화의소·태인 의병·대마도 순국."
+   },
+   "en": {
+    "clues": [
+     "계유상소 – opposing the abolition of 서원 (private academies)",
+     "지부복궐척화의소 – criticizing the Treaty of Ganghwa",
+     "청토역복의제소 – refusing the 단발령 (topknot-cutting decree)"
+    ],
+    "identifies": "The figure (가) who memorialized against the closure of academies, against the Ganghwa Treaty (kneeling with an axe), and against the topknot decree is 최익현 (Choe Ik-hyeon).",
+    "correct": "Choe Ik-hyeon raised a 의병 (righteous army) at Taein, Jeolla-do, in 1906 in opposition to the 을사늑약 (Eulsa Treaty, 1905).",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 해조신문 (Haejo sinmun) was published by Koreans in Vladivostok, Primorye.",
+      "belongsTo": "Koreans in Primorye"
+     },
+     {
+      "n": 2,
+      "why": "The 파리 장서 운동 (Paris petition movement) was led by Confucian scholars such as Gwak Jong-seok and Kim Chang-suk.",
+      "belongsTo": "Gwak Jong-seok, Kim Chang-suk"
+     },
+     {
+      "n": 4,
+      "why": "The 『사민필지』 (Samin pilji), a world geography in hangul, was written by Homer Hulbert.",
+      "belongsTo": "Hulbert (헐버트)"
+     },
+     {
+      "n": 5,
+      "why": "The 서전서숙 (Seojeon Seosuk) school in North Jiandao was founded by Yi Sang-seol.",
+      "belongsTo": "Yi Sang-seol (이상설)"
+     }
+    ],
+    "point": "Choe Ik-hyeon: 'Japan and the West are one', the axe memorial, the Taein righteous army, death on Tsushima."
+   }
+  },
+  "30": {
+   "era": "개항기",
+   "ko": {
+    "clues": [
+     "도망간 군수 조병갑을 찾아라",
+     "만석보도 허물어 버리자",
+     "폐정 개혁의 이행을 약속",
+     "전주성에서 물러나시오"
+    ],
+    "identifies": "고부 농민 봉기(1894.1)와 전주 화약(1894.5) 사이의 시기를 묻고 있다.",
+    "correct": "1차 봉기 때 농민군은 황토현에 이어 장성 황룡촌에서 관군(경군)을 격파하고 전주성을 점령하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "일본군의 경복궁 점령(1894.6)은 전주 화약 이후이다.",
+      "belongsTo": "전주 화약 이후"
+     },
+     {
+      "n": 2,
+      "why": "최제우가 처형된 것은 1864년으로 고부 봉기 이전이다.",
+      "belongsTo": "1864년"
+     },
+     {
+      "n": 3,
+      "why": "교조 신원을 위한 보은 집회는 1893년으로 고부 봉기 이전이다.",
+      "belongsTo": "1893년"
+     },
+     {
+      "n": 4,
+      "why": "남접과 북접이 논산에서 집결한 것은 2차 봉기(1894.10) 때이다.",
+      "belongsTo": "2차 봉기"
+     }
+    ],
+    "point": "고부 봉기 → 황토현·황룡촌 승리 → 전주성 점령 → 전주 화약 → 경복궁 점령 → 2차 봉기(논산 집결·우금치)."
+   },
+   "en": {
+    "clues": [
+     "'Find the fled magistrate Jo Byeong-gap!'",
+     "'Tear down the 만석보 (Manseok reservoir)!'",
+     "the court promised to carry out reforms",
+     "'withdraw from Jeonju Fortress'"
+    ],
+    "identifies": "The question asks about the period between the 고부 농민 봉기 (Gobu uprising, Jan 1894) and the 전주 화약 (Jeonju truce, May 1894).",
+    "correct": "In the first uprising the peasant army beat government troops at Hwangtohyeon and then at 황룡촌 (Hwangnyong-chon), Jangseong, before taking Jeonju Fortress.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Japan's occupation of Gyeongbokgung (June 1894) came after the Jeonju truce.",
+      "belongsTo": "After the Jeonju truce"
+     },
+     {
+      "n": 2,
+      "why": "Choe Je-u was executed in 1864, long before the Gobu uprising.",
+      "belongsTo": "1864"
+     },
+     {
+      "n": 3,
+      "why": "The Boeun rally for exonerating the founder (교조 신원) was in 1893, before the Gobu uprising.",
+      "belongsTo": "1893"
+     },
+     {
+      "n": 4,
+      "why": "The Southern and Northern Jeop gathering at Nonsan belongs to the second uprising (Oct 1894).",
+      "belongsTo": "Second uprising"
+     }
+    ],
+    "point": "Gobu → Hwangtohyeon & Hwangnyong-chon victories → Jeonju taken → Jeonju truce → Gyeongbokgung occupied → second uprising (Nonsan, Ugeumchi)."
+   }
+  },
+  "31": {
+   "era": "개항기",
+   "ko": {
+    "clues": [
+     "외무대신 고무라",
+     "러시아와 일본 두 나라 간에 발생한 분쟁",
+     "엄정중립의 준수를 굳게 결의"
+    ],
+    "identifies": "러일 간 분쟁을 앞두고 대한제국이 중립을 선언한 이 글은 국외 중립 선언(1904.1)이다.",
+    "correct": "러일 전쟁이 시작되자 일본은 1904년 2월 군사적 요충지 사용권을 확보한 한일 의정서를 강요하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "고종의 아관 파천은 1896년의 일이다.",
+      "belongsTo": "1896년"
+     },
+     {
+      "n": 2,
+      "why": "별기군은 1881년에 창설되었다.",
+      "belongsTo": "1881년"
+     },
+     {
+      "n": 3,
+      "why": "묄렌도르프는 임오군란 이후인 1882년 청의 추천으로 고문이 되었다.",
+      "belongsTo": "1882년"
+     },
+     {
+      "n": 4,
+      "why": "영국의 거문도 점령은 1885~1887년의 일이다.",
+      "belongsTo": "1885년"
+     }
+    ],
+    "point": "국외 중립 선언(1904.1) → 러일 전쟁·한일 의정서(1904.2) → 제1차 한일 협약(1904.8)."
+   },
+   "en": {
+    "clues": [
+     "Foreign Minister Komura",
+     "the dispute between Russia and Japan",
+     "firm resolve to observe strict neutrality"
+    ],
+    "identifies": "The text, in which Korea declares neutrality ahead of the Russo-Japanese conflict, is the 국외 중립 선언 (declaration of neutrality, Jan 1904).",
+    "correct": "When the Russo-Japanese War began, Japan forced the 한일 의정서 (Korea-Japan Protocol, Feb 1904), securing the use of militarily strategic sites.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Gojong's move to the Russian legation (아관 파천) was in 1896.",
+      "belongsTo": "1896"
+     },
+     {
+      "n": 2,
+      "why": "The 별기군 (Byeolgigun, special skills force) was created in 1881.",
+      "belongsTo": "1881"
+     },
+     {
+      "n": 3,
+      "why": "Möllendorff became adviser on Qing's recommendation in 1882, after the Imo Incident.",
+      "belongsTo": "1882"
+     },
+     {
+      "n": 4,
+      "why": "Britain occupied 거문도 (Geomundo) in 1885–1887.",
+      "belongsTo": "1885"
+     }
+    ],
+    "point": "Neutrality declaration (Jan 1904) → Russo-Japanese War & Korea-Japan Protocol (Feb 1904) → First Korea-Japan Agreement (Aug 1904)."
+   }
+  },
+  "32": {
+   "era": "개항기",
+   "ko": {
+    "clues": [
+     "고종이 황제로 즉위한 이후",
+     "칙령 제41호",
+     "울릉도를 울도로 개칭",
+     "석도(독도)"
+    ],
+    "identifies": "칙령 제41호(1900)를 반포한 (가)는 대한제국이다.",
+    "correct": "영화 '아리랑'(나운규, 1926)이 단성사에서 상영된 것은 일제 강점기이므로 대한제국 시기의 모습이 아니다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "지방 군대인 진위대는 대한제국 시기 확대 운영되었다.",
+      "belongsTo": "대한제국"
+     },
+     {
+      "n": 2,
+      "why": "광무학교는 1900년에 세워진 광업 기술 교육 기관이다.",
+      "belongsTo": "대한제국"
+     },
+     {
+      "n": 3,
+      "why": "1899년 서대문~청량리 구간에 전차가 개통되었다.",
+      "belongsTo": "대한제국"
+     },
+     {
+      "n": 5,
+      "why": "지계는 광무개혁 때 지계아문에서 발급한 토지 소유 증명서이다.",
+      "belongsTo": "대한제국"
+     }
+    ],
+    "point": "대한제국: 원수부·진위대, 지계, 전차 개통, 칙령 제41호 / 영화 아리랑은 1926년."
+   },
+   "en": {
+    "clues": [
+     "after Gojong ascended as emperor",
+     "Imperial Edict No. 41",
+     "renaming Ulleungdo as Uldo",
+     "석도 (Seokdo = Dokdo)"
+    ],
+    "identifies": "(가), which promulgated Imperial Edict No. 41 (1900), is 대한제국 (the Korean Empire).",
+    "correct": "The film 'Arirang' (Na Un-gyu, 1926) screened at Danseongsa belongs to the Japanese colonial period, so it is not a scene of the Korean Empire.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 진위대 (Jinwidae, provincial garrison troops) were expanded under the Korean Empire.",
+      "belongsTo": "Korean Empire"
+     },
+     {
+      "n": 2,
+      "why": "광무학교 (Gwangmu School) was a mining-technology school founded in 1900.",
+      "belongsTo": "Korean Empire"
+     },
+     {
+      "n": 3,
+      "why": "A streetcar opened between Seodaemun and Cheongnyangni in 1899.",
+      "belongsTo": "Korean Empire"
+     },
+     {
+      "n": 5,
+      "why": "The 지계 (jigye) were land-ownership certificates issued by the Jigye Amun during the Gwangmu Reform.",
+      "belongsTo": "Korean Empire"
+     }
+    ],
+    "point": "Korean Empire: Wonsubu & Jinwidae, 지계, the streetcar, Edict No. 41; the film Arirang is 1926."
+   }
+  },
+  "33": {
+   "era": "개항기",
+   "ko": {
+    "clues": [
+     "메가타가 주도하는 이 사업",
+     "구동화(舊銅貨)",
+     "신화(新貨)",
+     "우리 상인을 비롯한 조선인들이 큰 피해"
+    ],
+    "identifies": "재정 고문 메가타가 주도한 '이 사업'은 화폐 정리 사업(1905)이다.",
+    "correct": "화폐 정리 사업으로 일본 제일은행권이 본위 화폐가 되어 제일은행이 사실상 중앙은행 역할을 하였으므로, 그 진출 과정을 검색하는 것이 적절하다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "산미 증식 계획은 1920년대 일제의 식량 수탈 정책이다.",
+      "belongsTo": "1920년대"
+     },
+     {
+      "n": 2,
+      "why": "형평 운동은 1923년 백정 차별에 맞서 일어났다.",
+      "belongsTo": "1923년"
+     },
+     {
+      "n": 3,
+      "why": "군국기무처는 1894년 제1차 갑오개혁 때 설치되었다.",
+      "belongsTo": "갑오개혁"
+     },
+     {
+      "n": 4,
+      "why": "토지 조사 사업은 1910년대에 실시되었다.",
+      "belongsTo": "1910년대"
+     }
+    ],
+    "point": "메가타·백동화 정리·제일은행권 = 화폐 정리 사업, 한국 상인 몰락의 계기."
+   },
+   "en": {
+    "clues": [
+     "this project led by Megata",
+     "구동화 (old copper coins)",
+     "신화 (new currency)",
+     "Korean merchants suffered heavy losses"
+    ],
+    "identifies": "'This project' led by financial adviser Megata is the 화폐 정리 사업 (currency reorganization, 1905).",
+    "correct": "Through the currency reorganization the notes of Japan's 제일은행 (Dai-Ichi Bank) became the standard currency and the bank acted in effect as the central bank, so researching its advance into Korea fits.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 산미 증식 계획 (rice production increase plan) was a 1920s colonial policy.",
+      "belongsTo": "1920s"
+     },
+     {
+      "n": 2,
+      "why": "The 형평 운동 (Hyeongpyeong movement) arose in 1923 against discrimination of baekjeong.",
+      "belongsTo": "1923"
+     },
+     {
+      "n": 3,
+      "why": "The 군국기무처 (Deliberative Council) was set up in the First Gabo Reform of 1894.",
+      "belongsTo": "Gabo Reform"
+     },
+     {
+      "n": 4,
+      "why": "The 토지 조사 사업 (land survey project) was carried out in the 1910s.",
+      "belongsTo": "1910s"
+     }
+    ],
+    "point": "Megata, the white-copper coin exchange and Dai-Ichi Bank notes = currency reorganization, which ruined Korean merchants."
+   }
+  },
+  "34": {
+   "era": "개항기",
+   "ko": {
+    "clues": [
+     "통감의 지도를 받을 것",
+     "통감이 추천하는 일본인을 한국 관리에 임명",
+     "경찰 사무를 일본국 정부에 위탁"
+    ],
+    "identifies": "(가)는 한일 신협약(정미 7조약, 1907), (나)는 경찰권을 일본에 넘긴 각서(1910.6)이다.",
+    "correct": "1908년 이인영·허위가 이끈 13도 창의군이 서울 진공 작전을 전개하였다.",
+    "options": [
+     {
+      "n": 2,
+      "why": "보안회가 황무지 개간권 요구를 저지한 것은 1904년이다.",
+      "belongsTo": "1904년"
+     },
+     {
+      "n": 3,
+      "why": "신한 청년당의 파리 강화 회의 대표 파견은 1919년이다.",
+      "belongsTo": "1919년"
+     },
+     {
+      "n": 4,
+      "why": "치안 유지법은 1925년에 제정되었다.",
+      "belongsTo": "1925년"
+     },
+     {
+      "n": 5,
+      "why": "조미 수호 통상 조약은 1882년에 체결되었다.",
+      "belongsTo": "1882년"
+     }
+    ],
+    "point": "한일 신협약(1907) → 13도 창의군(1908) → 기유각서(1909) → 경찰권 박탈(1910.6) → 국권 피탈(1910.8)."
+   },
+   "en": {
+    "clues": [
+     "receive the 통감 (Resident-General)'s guidance",
+     "appoint Japanese recommended by the Resident-General as officials",
+     "entrust police affairs to the Japanese government"
+    ],
+    "identifies": "(가) is the 한일 신협약 (Jeongmi Seven-Article Treaty, 1907); (나) is the memorandum handing police power to Japan (June 1910).",
+    "correct": "In 1908 the 13도 창의군 (Thirteen-Province Righteous Army) led by Yi In-yeong and Heo Wi attempted the advance on Seoul.",
+    "options": [
+     {
+      "n": 2,
+      "why": "The 보안회 (Boanhoe) blocked Japan's demand for wasteland reclamation rights in 1904.",
+      "belongsTo": "1904"
+     },
+     {
+      "n": 3,
+      "why": "The 신한 청년당 (New Korea Youth Party) sent a delegate to the Paris Peace Conference in 1919.",
+      "belongsTo": "1919"
+     },
+     {
+      "n": 4,
+      "why": "The 치안 유지법 (Peace Preservation Law) was enacted in 1925.",
+      "belongsTo": "1925"
+     },
+     {
+      "n": 5,
+      "why": "The Korea-U.S. Treaty with its good-offices clause was signed in 1882.",
+      "belongsTo": "1882"
+     }
+    ],
+    "point": "Jeongmi Treaty (1907) → Seoul campaign (1908) → Giyu memorandum (1909) → police power lost (June 1910) → annexation (Aug 1910)."
+   }
+  },
+  "35": {
+   "era": "일제강점기",
+   "ko": {
+    "clues": [
+     "김한종",
+     "1917년 대구에서 박상진을 만나 가입",
+     "독립운동 자금을 모으는 활동",
+     "총사령 박상진"
+    ],
+    "identifies": "박상진이 총사령을 맡은 (가) 단체는 대한 광복회이다.",
+    "correct": "대한 광복회는 군대식 조직을 갖추고 공화 정체의 근대 국가 건설을 지향하였다.",
+    "options": [
+     {
+      "n": 2,
+      "why": "신채호의 조선 혁명 선언을 활동 지침으로 삼은 것은 의열단이다.",
+      "belongsTo": "의열단"
+     },
+     {
+      "n": 3,
+      "why": "태극 서관을 운영하여 계몽 서적을 보급한 것은 신민회이다.",
+      "belongsTo": "신민회"
+     },
+     {
+      "n": 4,
+      "why": "국권 반환 요구서를 총독부에 제출하려 한 것은 독립 의군부이다.",
+      "belongsTo": "독립 의군부"
+     },
+     {
+      "n": 5,
+      "why": "관민 공동회를 열어 헌의 6조를 결의한 것은 독립 협회이다.",
+      "belongsTo": "독립 협회"
+     }
+    ],
+    "point": "1910년대 비밀 결사: 독립 의군부(임병찬, 복벽주의) vs 대한 광복회(박상진, 공화주의)."
+   },
+   "en": {
+    "clues": [
+     "Kim Han-jong",
+     "joined after meeting Park Sang-jin in Daegu in 1917",
+     "raising funds for independence",
+     "commander Park Sang-jin"
+    ],
+    "identifies": "(가), with Park Sang-jin as commander, is the 대한 광복회 (Korean Restoration Association).",
+    "correct": "The Korean Restoration Association was organized along military lines and aimed at founding a modern state with a 공화 정체 (republican form of government).",
+    "options": [
+     {
+      "n": 2,
+      "why": "Taking Sin Chae-ho's 조선 혁명 선언 (Declaration of Korean Revolution) as its guideline was the 의열단 (Heroic Corps).",
+      "belongsTo": "Uiyeoldan (의열단)"
+     },
+     {
+      "n": 3,
+      "why": "Running the 태극 서관 (Taegeuk bookstore) to spread enlightenment books was the 신민회 (New People's Association).",
+      "belongsTo": "Sinminhoe (신민회)"
+     },
+     {
+      "n": 4,
+      "why": "Trying to submit a demand for the return of sovereignty to the Government-General was the 독립 의군부 (Righteous Army for Independence).",
+      "belongsTo": "Dongnip Uigunbu (독립 의군부)"
+     },
+     {
+      "n": 5,
+      "why": "Holding the 관민 공동회 (joint assembly of officials and people) and adopting the 헌의 6조 (Six Proposals) was the Independence Club.",
+      "belongsTo": "Independence Club (독립 협회)"
+     }
+    ],
+    "point": "1910s secret societies: Dongnip Uigunbu (Im Byeong-chan, restoration of monarchy) vs Korean Restoration Association (Park Sang-jin, republic)."
+   }
+  },
+  "36": {
+   "era": "일제강점기",
+   "ko": {
+    "clues": [
+     "파차파 캠프의 형성",
+     "흥사단 본부의 활동",
+     "대한인 국민회의 창립"
+    ],
+    "identifies": "파차파 캠프(리버사이드)·흥사단 본부·대한인 국민회가 있었던 (가) 지역은 미국 캘리포니아주이다.",
+    "correct": "지도의 ㉣ 미국 캘리포니아주에는 안창호가 세운 파차파 캠프가 형성되었고, 샌프란시스코에서 대한인 국민회가 창립되었다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "㉠ 중국 남만주는 삼원보에 경학사·신흥 강습소가 세워진 지역이다.",
+      "belongsTo": "남만주(삼원보)"
+     },
+     {
+      "n": 2,
+      "why": "㉡ 러시아 연해주는 신한촌·권업회·대한 광복군 정부가 있던 지역이다.",
+      "belongsTo": "연해주"
+     },
+     {
+      "n": 3,
+      "why": "㉢ 일본 관동은 관동 대지진(1923) 때 한인 학살이 일어난 지역이다.",
+      "belongsTo": "일본 관동"
+     },
+     {
+      "n": 5,
+      "why": "㉤ 멕시코 유카탄주는 한인들이 에네켄 농장 노동자로 이주한 지역이다.",
+      "belongsTo": "멕시코"
+     }
+    ],
+    "point": "미주: 파차파 캠프·대한인 국민회·흥사단 / 연해주: 신한촌·권업회 / 멕시코: 에네켄 농장."
+   },
+   "en": {
+    "clues": [
+     "formation of the Pachappa Camp",
+     "activities of the 흥사단 (Heungsadan) headquarters",
+     "founding of the 대한인 국민회 (Korean National Association)"
+    ],
+    "identifies": "The region (가) with the Pachappa Camp (Riverside), the Heungsadan headquarters and the Korean National Association is California, USA.",
+    "correct": "On the map, ㉣ California is where Ahn Chang-ho's Pachappa Camp formed and the Korean National Association was founded in San Francisco.",
+    "options": [
+     {
+      "n": 1,
+      "why": "㉠ Southern Manchuria is where 경학사 (Gyeonghaksa) and the Sinheung training school were set up at Samwonbo.",
+      "belongsTo": "Southern Manchuria (Samwonbo)"
+     },
+     {
+      "n": 2,
+      "why": "㉡ Primorye, Russia, is where 신한촌 (Sinhanchon), the 권업회 (Gwoneophoe) and the Korean Restoration Army Government were.",
+      "belongsTo": "Primorye"
+     },
+     {
+      "n": 3,
+      "why": "㉢ Kantō, Japan, is where Koreans were massacred after the Great Kantō Earthquake (1923).",
+      "belongsTo": "Kantō, Japan"
+     },
+     {
+      "n": 5,
+      "why": "㉤ Yucatán, Mexico, is where Koreans migrated as laborers on henequen plantations.",
+      "belongsTo": "Mexico"
+     }
+    ],
+    "point": "America: Pachappa Camp, Korean National Association, Heungsadan; Primorye: Sinhanchon, Gwoneophoe; Mexico: henequen farms."
+   }
+  },
+  "37": {
+   "era": "일제강점기",
+   "ko": {
+    "clues": [
+     "3·1 운동을 계기로",
+     "상하이에 수립",
+     "독립운동 자금을 지원"
+    ],
+    "identifies": "3·1 운동을 계기로 상하이에 수립된 (가)는 대한민국 임시 정부이다.",
+    "correct": "대한민국 임시 정부는 임시 사료 편찬회를 두어 『한일 관계 사료집』을 간행하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "조선 혁명 간부 학교는 김원봉 등 의열단이 난징에 설립하였다.",
+      "belongsTo": "의열단(김원봉)"
+     },
+     {
+      "n": 2,
+      "why": "만세보는 천도교에서 발행한 신문이다.",
+      "belongsTo": "천도교"
+     },
+     {
+      "n": 3,
+      "why": "오산 학교(이승훈)·대성 학교(안창호)는 신민회 계열 인사들이 세웠다.",
+      "belongsTo": "신민회"
+     },
+     {
+      "n": 5,
+      "why": "광주 학생 항일 운동에 진상 조사단을 파견한 것은 신간회이다.",
+      "belongsTo": "신간회"
+     }
+    ],
+    "point": "임시 정부: 연통제·교통국, 독립 공채, 구미 위원부, 『한일 관계 사료집』, 독립신문."
+   },
+   "en": {
+    "clues": [
+     "triggered by the March 1st Movement",
+     "established in Shanghai",
+     "supported with independence funds"
+    ],
+    "identifies": "(가), established in Shanghai in the wake of the March 1st Movement, is 대한민국 임시 정부 (the Provisional Government of the Republic of Korea).",
+    "correct": "The Provisional Government set up a 임시 사료 편찬회 (Provisional Historiography Committee) and published the 『한일 관계 사료집』 (Collection of Korea-Japan Relations Materials).",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 조선 혁명 간부 학교 (Korean Revolutionary Cadre School) was founded in Nanjing by Kim Won-bong's Uiyeoldan.",
+      "belongsTo": "Uiyeoldan (Kim Won-bong)"
+     },
+     {
+      "n": 2,
+      "why": "The 만세보 (Mansebo) newspaper was published by Cheondogyo.",
+      "belongsTo": "Cheondogyo (천도교)"
+     },
+     {
+      "n": 3,
+      "why": "오산 학교 (Yi Seung-hun) and 대성 학교 (Ahn Chang-ho) were founded by Sinminhoe members.",
+      "belongsTo": "Sinminhoe (신민회)"
+     },
+     {
+      "n": 5,
+      "why": "Sending a fact-finding team to support the Gwangju Student Movement was the 신간회 (Singanhoe).",
+      "belongsTo": "Singanhoe (신간회)"
+     }
+    ],
+    "point": "Provisional Government: 연통제 & 교통국 networks, independence bonds, Korean Commission in Washington, the Korea-Japan materials collection, the Dongnip Sinmun."
+   }
+  },
+  "38": {
+   "era": "일제강점기",
+   "ko": {
+    "clues": [
+     "중외일보 기사",
+     "일제의 검열로 삭제",
+     "이른바 문화 통치를 표방"
+    ],
+    "identifies": "밑줄 그은 '시기'는 1920년대 이른바 문화 통치 시기이다.",
+    "correct": "문화 통치 시기 일제는 지방 자치를 내세워 자문 기구인 도 평의회, 면 협의회를 설치하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "원수부는 1899년 대한제국이 창설한 군 통수 기구이다.",
+      "belongsTo": "대한제국"
+     },
+     {
+      "n": 2,
+      "why": "헌병 경찰제는 1910년대 무단 통치기에 실시되었다.",
+      "belongsTo": "1910년대 무단 통치"
+     },
+     {
+      "n": 3,
+      "why": "조선 태형령은 1912년 무단 통치기에 공포되었다.",
+      "belongsTo": "1910년대 무단 통치"
+     },
+     {
+      "n": 4,
+      "why": "동양 척식 주식회사는 1908년 통감부 시기에 설립되었다.",
+      "belongsTo": "통감부 시기(1908)"
+     }
+    ],
+    "point": "문화 통치: 보통 경찰제, 한글 신문 허용(검열), 도 평의회·면 협의회, 치안 유지법, 산미 증식 계획."
+   },
+   "en": {
+    "clues": [
+     "Jungoe Ilbo article",
+     "deleted by Japanese censorship",
+     "the so-called 문화 통치 (cultural rule)"
+    ],
+    "identifies": "The underlined 'period' is the so-called cultural rule of the 1920s.",
+    "correct": "Under cultural rule Japan, claiming local self-government, set up advisory bodies: 도 평의회 (provincial councils) and 면 협의회 (township councils).",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 원수부 (Wonsubu, Supreme Military Command) was created by the Korean Empire in 1899.",
+      "belongsTo": "Korean Empire"
+     },
+     {
+      "n": 2,
+      "why": "The 헌병 경찰제 (military-police system) belongs to the 1910s military rule.",
+      "belongsTo": "1910s military rule"
+     },
+     {
+      "n": 3,
+      "why": "The 조선 태형령 (Flogging Ordinance) was promulgated in 1912 under military rule.",
+      "belongsTo": "1910s military rule"
+     },
+     {
+      "n": 4,
+      "why": "The Oriental Development Company was founded in 1908 under the Residency-General.",
+      "belongsTo": "Residency-General (1908)"
+     }
+    ],
+    "point": "Cultural rule: ordinary police, Korean-language papers allowed (with censorship), provincial & township councils, Peace Preservation Law, rice production plan."
+   }
+  },
+  "39": {
+   "era": "일제강점기",
+   "ko": {
+    "clues": [
+     "국민 총력 조선 연맹",
+     "일본어 생활을 실천하자",
+     "국가 총동원법이 시행되던 시기"
+    ],
+    "identifies": "국가 총동원법(1938)이 시행되던 민족 말살 통치기(전시 동원 체제)의 모습을 묻고 있다.",
+    "correct": "경성 제국 대학은 민립 대학 설립 운동에 대응하여 1924년 문화 통치기에 설립되었으므로 이 시기의 모습이 아니다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "신사 참배 강요는 1930년대 후반 민족 말살 통치기의 모습이다.",
+      "belongsTo": "민족 말살 통치기"
+     },
+     {
+      "n": 2,
+      "why": "여성에게 몸뻬 착용을 강요한 것은 전시 동원 체제의 모습이다.",
+      "belongsTo": "민족 말살 통치기"
+     },
+     {
+      "n": 3,
+      "why": "학생을 근로 보국대로 동원한 것은 전시 동원 체제의 모습이다.",
+      "belongsTo": "민족 말살 통치기"
+     },
+     {
+      "n": 4,
+      "why": "일부 부호의 국방 헌금 협력은 전시 체제기의 친일 행위이다.",
+      "belongsTo": "민족 말살 통치기"
+     }
+    ],
+    "point": "경성 제국 대학(1924)은 문화 통치기, 신사 참배·몸뻬·근로 보국대·국방 헌금은 전시 동원기이다."
+   },
+   "en": {
+    "clues": [
+     "Korean League for General Mobilization of National Spirit (국민 총력 조선 연맹)",
+     "'practice Japanese-language life'",
+     "when the 국가 총동원법 (National Mobilization Law) was in force"
+    ],
+    "identifies": "The question asks about scenes of the 민족 말살 통치 (cultural obliteration rule, wartime mobilization) period under the National Mobilization Law (1938).",
+    "correct": "Keijō (Gyeongseong) Imperial University was founded in 1924 under cultural rule, in response to the movement for a private Korean university, so it is not a scene of this period.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Forced 신사 참배 (Shinto shrine worship) belongs to the late-1930s obliteration period.",
+      "belongsTo": "Cultural obliteration period"
+     },
+     {
+      "n": 2,
+      "why": "Making women wear 몸뻬 (monpe work trousers) belongs to the wartime mobilization system.",
+      "belongsTo": "Cultural obliteration period"
+     },
+     {
+      "n": 3,
+      "why": "Mobilizing students into 근로 보국대 (labor service corps) belongs to the wartime mobilization system.",
+      "belongsTo": "Cultural obliteration period"
+     },
+     {
+      "n": 4,
+      "why": "Some wealthy men cooperating with 국방 헌금 (national defense donations) was collaboration during the wartime period.",
+      "belongsTo": "Cultural obliteration period"
+     }
+    ],
+    "point": "Keijō Imperial University (1924) is cultural rule; shrine worship, monpe, labor corps and defense donations are wartime mobilization."
+   }
+  },
+  "40": {
+   "era": "일제강점기",
+   "ko": {
+    "clues": [
+     "1940년 중국 충칭에서 창설",
+     "한글 암호표",
+     "미국 전략 정보국(OSS)과 연계",
+     "국내 진공 작전"
+    ],
+    "identifies": "1940년 충칭에서 창설되어 OSS와 국내 진공 작전을 준비한 (가) 부대는 한국광복군이다.",
+    "correct": "한국광복군은 지청천을 총사령관, 이범석을 참모장으로 하여 창설되었다.",
+    "options": [
+     {
+      "n": 2,
+      "why": "청산리 전투(1920)는 김좌진의 북로 군정서 등 독립군 연합 부대의 승리이다.",
+      "belongsTo": "북로 군정서 등"
+     },
+     {
+      "n": 3,
+      "why": "동북 항일 연군으로 개편되어 유격전을 펼친 것은 만주의 사회주의 계열 항일 유격대이다.",
+      "belongsTo": "동북 인민 혁명군 계열"
+     },
+     {
+      "n": 4,
+      "why": "대전자령 전투는 지청천의 한국 독립군이 중국군과 연합하여 승리한 전투이다.",
+      "belongsTo": "한국 독립군"
+     },
+     {
+      "n": 5,
+      "why": "중국 관내 최초의 한인 무장 부대는 1938년 창설된 조선 의용대이다.",
+      "belongsTo": "조선 의용대"
+     }
+    ],
+    "point": "중국 관내 최초 = 조선 의용대(1938), 임시 정부 정규군 = 한국광복군(1940, 지청천, OSS 연계)."
+   },
+   "en": {
+    "clues": [
+     "founded in 1940 in Chongqing, China",
+     "hangul code table",
+     "linked with the U.S. OSS (Office of Strategic Services)",
+     "homeland advance operation"
+    ],
+    "identifies": "(가), founded in Chongqing in 1940 and preparing a homeland operation with the OSS, is the 한국광복군 (Korean Liberation Army).",
+    "correct": "The Korean Liberation Army was founded with Ji Cheong-cheon as commander-in-chief and Yi Beom-seok as chief of staff.",
+    "options": [
+     {
+      "n": 2,
+      "why": "The Battle of Cheongsan-ri (1920) was won by allied independence units such as Kim Jwa-jin's Northern Military Administration.",
+      "belongsTo": "Bungno Gunjeongseo etc."
+     },
+     {
+      "n": 3,
+      "why": "Reorganizing into the 동북 항일 연군 (Northeast Anti-Japanese United Army) and waging guerrilla war was the socialist anti-Japanese guerrillas in Manchuria.",
+      "belongsTo": "Manchurian socialist guerrillas"
+     },
+     {
+      "n": 4,
+      "why": "The Battle of Daejeonja-ryeong was won by Ji Cheong-cheon's Korean Independence Army together with Chinese forces.",
+      "belongsTo": "Korean Independence Army (한국 독립군)"
+     },
+     {
+      "n": 5,
+      "why": "The first Korean armed unit organized in China proper was the 조선 의용대 (Korean Volunteer Corps, 1938).",
+      "belongsTo": "Korean Volunteer Corps"
+     }
+    ],
+    "point": "First in China proper = Korean Volunteer Corps (1938); the Provisional Government's army = Korean Liberation Army (1940, Ji Cheong-cheon, OSS)."
+   }
+  },
+  "41": {
+   "era": "일제강점기",
+   "ko": {
+    "clues": [
+     "대공황의 여파",
+     "가마니 짜기에 동원",
+     "춘궁 퇴치, 부채 근절",
+     "농촌 진흥 운동"
+    ],
+    "identifies": "대공황 이후 일제가 농촌 진흥 운동을 벌인 '이 시기'는 1930년대이다.",
+    "correct": "농촌 진흥 운동과 함께 일제는 1934년 소작 조건을 일부 개선하는 조선 농지령을 제정하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "회사령은 1910년 무단 통치기에 공포되었다.",
+      "belongsTo": "1910년"
+     },
+     {
+      "n": 2,
+      "why": "신한공사는 광복 후 미 군정이 일본인 재산 관리를 위해 설치하였다.",
+      "belongsTo": "미 군정기"
+     },
+     {
+      "n": 4,
+      "why": "황국 중앙 총상회는 1898년 서울 상인들이 조직하였다.",
+      "belongsTo": "대한제국(1898)"
+     },
+     {
+      "n": 5,
+      "why": "조선 물산 공진회는 1915년에 처음 개최되었다.",
+      "belongsTo": "1910년대"
+     }
+    ],
+    "point": "1930년대 농촌 대책: 농촌 진흥 운동(1932) + 조선 소작 조정령(1932) + 조선 농지령(1934)."
+   },
+   "en": {
+    "clues": [
+     "aftermath of the Great Depression",
+     "students mobilized to weave straw sacks",
+     "eliminating spring hunger and debt",
+     "농촌 진흥 운동 (Rural Revitalization Campaign)"
+    ],
+    "identifies": "'This period', when Japan ran the Rural Revitalization Campaign after the Great Depression, is the 1930s.",
+    "correct": "Alongside the campaign, Japan enacted the 조선 농지령 (Korean Farmland Ordinance) in 1934, partly improving tenancy conditions.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 회사령 (Company Law) was promulgated in 1910 under military rule.",
+      "belongsTo": "1910"
+     },
+     {
+      "n": 2,
+      "why": "The 신한공사 (New Korea Company) was set up by the U.S. Military Government after liberation to manage Japanese-owned property.",
+      "belongsTo": "U.S. Military Government"
+     },
+     {
+      "n": 4,
+      "why": "The 황국 중앙 총상회 (Imperial Central Merchants' Association) was organized by Seoul merchants in 1898.",
+      "belongsTo": "Korean Empire (1898)"
+     },
+     {
+      "n": 5,
+      "why": "The 조선 물산 공진회 (Joseon Industrial Exhibition) was first held in 1915.",
+      "belongsTo": "1910s"
+     }
+    ],
+    "point": "1930s rural measures: Rural Revitalization Campaign (1932), Tenancy Arbitration Ordinance (1932), Farmland Ordinance (1934)."
+   }
+  },
+  "42": {
+   "era": "일제강점기",
+   "ko": {
+    "clues": [
+     "유교계에 3대 문제",
+     "개량하고 구신(求新)",
+     "『서북 학회 월보』",
+     "국혼(國魂)을 강조"
+    ],
+    "identifies": "유교 구신론을 주장하고 국혼을 강조한 (가)는 박은식이다.",
+    "correct": "박은식은 일본의 침략 과정을 서술한 『한국통사』와 『한국독립운동지혈사』를 저술하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "실증주의 사학의 진단 학회는 이병도·손진태 등이 조직하였다.",
+      "belongsTo": "이병도 등"
+     },
+     {
+      "n": 2,
+      "why": "「독사신론」을 연재하여 민족주의 사관을 내세운 인물은 신채호이다.",
+      "belongsTo": "신채호"
+     },
+     {
+      "n": 4,
+      "why": "『여유당전서』 간행 등 조선학 운동은 정인보·안재홍 등이 이끌었다.",
+      "belongsTo": "정인보·안재홍"
+     },
+     {
+      "n": 5,
+      "why": "『조선사회경제사』로 정체성론을 반박한 인물은 백남운이다.",
+      "belongsTo": "백남운"
+     }
+    ],
+    "point": "박은식: 국혼·유교 구신론·『한국통사』 / 신채호: 낭가 사상·「독사신론」·『조선상고사』."
+   },
+   "en": {
+    "clues": [
+     "three major problems of the Confucian world",
+     "reform and 구신 (seeking the new)",
+     "『서북 학회 월보』 (Northwest Society monthly)",
+     "stress on 국혼 (national soul)"
+    ],
+    "identifies": "(가), who argued for Confucian renewal (유교 구신론) and stressed the national soul, is 박은식 (Park Eun-sik).",
+    "correct": "Park Eun-sik wrote the 『한국통사』 (Painful History of Korea), describing Japan's aggression, and the 『한국독립운동지혈사』.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 진단 학회 (Chindan Society) of positivist history was organized by Yi Byeong-do, Son Jin-tae and others.",
+      "belongsTo": "Yi Byeong-do et al."
+     },
+     {
+      "n": 2,
+      "why": "Serializing 「독사신론」 (A New Reading of History) and stressing nationalist historiography was Sin Chae-ho.",
+      "belongsTo": "Sin Chae-ho (신채호)"
+     },
+     {
+      "n": 4,
+      "why": "The 조선학 운동 (Korean Studies movement), including publishing the 『여유당전서』, was led by Jeong In-bo, An Jae-hong and others.",
+      "belongsTo": "Jeong In-bo, An Jae-hong"
+     },
+     {
+      "n": 5,
+      "why": "Refuting the stagnation theory in 『조선사회경제사』 was Baek Nam-un.",
+      "belongsTo": "Baek Nam-un (백남운)"
+     }
+    ],
+    "point": "Park Eun-sik: national soul, Confucian renewal, 『한국통사』; Sin Chae-ho: 낭가 thought, 「독사신론」, 『조선상고사』."
+   }
+  },
+  "43": {
+   "era": "일제강점기",
+   "ko": {
+    "clues": [
+     "서울이 경성으로 불리던 시기",
+     "반도 호텔",
+     "조선 총독부가 식민 통치를 하던 시기",
+     "토막집"
+    ],
+    "identifies": "밑줄 그은 '시기'는 조선 총독부가 통치한 일제 강점기이다.",
+    "correct": "경인선 기공식은 1897년으로 국권 피탈 이전의 일이므로 일제 강점기의 모습이 아니다.",
+    "options": [
+     {
+      "n": 2,
+      "why": "경평 축구 대회는 1929년부터 열렸다.",
+      "belongsTo": "일제강점기"
+     },
+     {
+      "n": 3,
+      "why": "황국 신민 서사 암송은 1937년 이후 강요되었다.",
+      "belongsTo": "일제강점기"
+     },
+     {
+      "n": 4,
+      "why": "영단주택은 1940년대 조선 주택 영단이 공급한 주택이다.",
+      "belongsTo": "일제강점기"
+     },
+     {
+      "n": 5,
+      "why": "잡지 『삼천리』는 1929년에 창간되었다.",
+      "belongsTo": "일제강점기"
+     }
+    ],
+    "point": "경인선 기공(1897)·개통(1899)은 개항기, 경평 축구·삼천리·영단주택·황국 신민 서사는 일제 강점기이다."
+   },
+   "en": {
+    "clues": [
+     "when Seoul was called Gyeongseong (Keijō)",
+     "Bando (Hanto) Hotel",
+     "when the Government-General ruled",
+     "토막집 (tomak, mud huts)"
+    ],
+    "identifies": "The underlined 'period' is the Japanese colonial period under the Government-General.",
+    "correct": "The groundbreaking of the Gyeongin railway took place in 1897, before annexation, so it is not a scene of the colonial period.",
+    "options": [
+     {
+      "n": 2,
+      "why": "The Gyeong-Pyeong (Seoul–Pyongyang) football matches were held from 1929.",
+      "belongsTo": "Colonial period"
+     },
+     {
+      "n": 3,
+      "why": "Reciting the 황국 신민 서사 (Oath of Imperial Subjects) was forced from 1937.",
+      "belongsTo": "Colonial period"
+     },
+     {
+      "n": 4,
+      "why": "영단주택 (Yeongdan housing) was supplied by the Korea Housing Corporation in the 1940s.",
+      "belongsTo": "Colonial period"
+     },
+     {
+      "n": 5,
+      "why": "The magazine 『삼천리』 (Samcheolli) was founded in 1929.",
+      "belongsTo": "Colonial period"
+     }
+    ],
+    "point": "Gyeongin railway groundbreaking (1897) and opening (1899) are the open-port era; Gyeong-Pyeong football, Samcheolli, Yeongdan housing and the imperial oath are colonial."
+   }
+  },
+  "44": {
+   "era": "현대",
+   "ko": {
+    "clues": [
+     "조선 건국 준비 위원회 위원장",
+     "원호회",
+     "1945년",
+     "우리들은 우리들의 힘으로"
+    ],
+    "identifies": "1945년 조선 건국 준비 위원회의 위원장이었던 (가)는 여운형이다.",
+    "correct": "여운형은 1922년 모스크바에서 열린 극동 인민 대표 대회에 참석하여 의장단으로 선출되었다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "의열단을 조직하고 단장으로 활동한 인물은 김원봉이다.",
+      "belongsTo": "김원봉"
+     },
+     {
+      "n": 2,
+      "why": "1948년 남북 협상에 참석한 인물은 김구·김규식 등이다.",
+      "belongsTo": "김구·김규식"
+     },
+     {
+      "n": 4,
+      "why": "정읍에서 남한 단독 정부 수립을 주장한 인물은 이승만이다.",
+      "belongsTo": "이승만"
+     },
+     {
+      "n": 5,
+      "why": "삼균주의를 제창한 인물은 조소앙이다.",
+      "belongsTo": "조소앙"
+     }
+    ],
+    "point": "여운형: 조선 건국 동맹·건준·좌우 합작 위원회 / 김구·김규식: 남북 협상 / 이승만: 정읍 발언."
+   },
+   "en": {
+    "clues": [
+     "chairman of the 조선 건국 준비 위원회 (Committee for the Preparation of Korean Independence)",
+     "Relief Association (원호회)",
+     "1945",
+     "'by our own strength'"
+    ],
+    "identifies": "(가), chairman of the Committee for the Preparation of Korean Independence in 1945, is 여운형 (Yeo Un-hyeong).",
+    "correct": "Yeo Un-hyeong attended the Congress of the Toilers of the Far East (극동 인민 대표 대회) in Moscow in 1922 and was elected to its presidium.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Organizing the 의열단 (Heroic Corps) and serving as its leader was Kim Won-bong.",
+      "belongsTo": "Kim Won-bong (김원봉)"
+     },
+     {
+      "n": 2,
+      "why": "Attending the 1948 North-South negotiations were Kim Gu, Kim Gyu-sik and others.",
+      "belongsTo": "Kim Gu, Kim Gyu-sik"
+     },
+     {
+      "n": 4,
+      "why": "Calling for a separate South Korean government at Jeongeup was Syngman Rhee.",
+      "belongsTo": "Syngman Rhee (이승만)"
+     },
+     {
+      "n": 5,
+      "why": "Proposing 삼균주의 (the Three Equalities doctrine) was Jo So-ang.",
+      "belongsTo": "Jo So-ang (조소앙)"
+     }
+    ],
+    "point": "Yeo Un-hyeong: Korean Founding League, the Preparation Committee, Left-Right Coalition Committee; Kim Gu & Kim Gyu-sik: North-South talks; Rhee: Jeongeup remark."
+   }
+  },
+  "45": {
+   "era": "현대",
+   "ko": {
+    "clues": [
+     "우리나라에서 처음으로 실시된 총선거",
+     "5月10日 선거일",
+     "후보자 기호를 막대기 개수로 표시"
+    ],
+    "identifies": "밑줄 그은 '총선거'는 1948년 5·10 총선거이다.",
+    "correct": "5·10 총선거는 헌법을 제정할 제헌 국회의원을 선출하기 위해 실시되었다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "비례 대표제(전국구)는 1963년 제6대 총선부터 도입되었다.",
+      "belongsTo": "1963년 이후"
+     },
+     {
+      "n": 2,
+      "why": "5·16 군사 정변은 1961년으로 5·10 총선거보다 훨씬 뒤이다.",
+      "belongsTo": "1961년 이후"
+     },
+     {
+      "n": 4,
+      "why": "통일 주체 국민 회의는 유신 체제(1972)에서 만들어진 기구이다.",
+      "belongsTo": "유신 체제"
+     },
+     {
+      "n": 5,
+      "why": "민의원·참의원의 양원제 국회는 4·19 혁명 이후 1960년 7·29 총선으로 구성되었다.",
+      "belongsTo": "장면 내각(1960)"
+     }
+    ],
+    "point": "5·10 총선거: 최초의 보통 선거, 제헌 국회(임기 2년), 김구·김규식 등 남북 협상파 불참."
+   },
+   "en": {
+    "clues": [
+     "first general election held in Korea",
+     "'May 10 election day'",
+     "candidate numbers shown with bars for illiterate voters"
+    ],
+    "identifies": "The underlined 'general election' is the 5·10 총선거 (May 10 general election, 1948).",
+    "correct": "The May 10 election was held to elect members of the 제헌 국회 (Constitutional Assembly) that would draft the constitution.",
+    "options": [
+     {
+      "n": 1,
+      "why": "Proportional representation (the national list) was introduced from the 6th general election in 1963.",
+      "belongsTo": "From 1963"
+     },
+     {
+      "n": 2,
+      "why": "The May 16 military coup was in 1961, well after the May 10 election.",
+      "belongsTo": "After 1961"
+     },
+     {
+      "n": 4,
+      "why": "The 통일 주체 국민 회의 (National Conference for Unification) was created under the Yushin system (1972).",
+      "belongsTo": "Yushin system"
+     },
+     {
+      "n": 5,
+      "why": "The bicameral assembly of 민의원 (House of Representatives) and 참의원 (House of Councillors) was formed by the July 29, 1960 election after the April Revolution.",
+      "belongsTo": "Chang Myon cabinet (1960)"
+     }
+    ],
+    "point": "May 10 election: first universal suffrage, Constitutional Assembly (2-year term), boycotted by Kim Gu, Kim Gyu-sik and the North-South negotiation camp."
+   }
+  },
+  "46": {
+   "era": "현대",
+   "ko": {
+    "clues": [
+     "경제 개발 5개년 계획 추진",
+     "경부 고속 도로 개통",
+     "새마을 운동의 시작",
+     "10월 유신 단행과 긴급 조치"
+    ],
+    "identifies": "경부 고속 도로 개통·새마을 운동·10월 유신으로 보아 (가)는 박정희 정부이다.",
+    "correct": "박정희 정부 시기인 1971년 서울 철거민을 강제 이주시킨 정책에 반발하여 광주 대단지 사건이 일어났다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "경향신문 폐간(1959)은 이승만 정부 때의 일이다.",
+      "belongsTo": "이승만 정부"
+     },
+     {
+      "n": 2,
+      "why": "전국 민주 노동조합 총연맹은 1995년 김영삼 정부 때 창립되었다.",
+      "belongsTo": "김영삼 정부"
+     },
+     {
+      "n": 3,
+      "why": "진실·화해를 위한 과거사 정리 기본법은 2005년 노무현 정부 때 제정되었다.",
+      "belongsTo": "노무현 정부"
+     },
+     {
+      "n": 4,
+      "why": "최저 임금 위원회는 최저 임금법 제정에 따라 1980년대 후반에 설치되었다.",
+      "belongsTo": "전두환 정부"
+     }
+    ],
+    "point": "박정희 정부: 경부 고속 도로(1970), 새마을 운동(1970), 광주 대단지 사건(1971), 전태일 분신(1970), 유신(1972)."
+   },
+   "en": {
+    "clues": [
+     "promoting the Five-Year Economic Development Plans",
+     "opening of the Gyeongbu Expressway",
+     "start of the 새마을 운동 (Saemaul movement)",
+     "October Yushin and emergency measures"
+    ],
+    "identifies": "The Gyeongbu Expressway, Saemaul movement and October Yushin show that (가) is the 박정희 (Park Chung-hee) government.",
+    "correct": "Under Park Chung-hee, in 1971, the 광주 대단지 사건 (Gwangju Housing Complex incident) broke out in protest against the forced resettlement of Seoul's evicted residents.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The closure of the 경향신문 (Kyunghyang Shinmun) in 1959 was under the Syngman Rhee government.",
+      "belongsTo": "Syngman Rhee government"
+     },
+     {
+      "n": 2,
+      "why": "The Korean Confederation of Trade Unions (민주노총) was founded in 1995 under Kim Young-sam.",
+      "belongsTo": "Kim Young-sam government"
+     },
+     {
+      "n": 3,
+      "why": "The Framework Act on Truth and Reconciliation was enacted in 2005 under Roh Moo-hyun.",
+      "belongsTo": "Roh Moo-hyun government"
+     },
+     {
+      "n": 4,
+      "why": "The Minimum Wage Commission was set up in the late 1980s following the enactment of the Minimum Wage Act.",
+      "belongsTo": "Chun Doo-hwan government"
+     }
+    ],
+    "point": "Park Chung-hee: Gyeongbu Expressway (1970), Saemaul (1970), Gwangju Housing Complex incident (1971), Jeon Tae-il (1970), Yushin (1972)."
+   }
+  },
+  "47": {
+   "era": "현대",
+   "ko": {
+    "clues": [
+     "남영동 대공분실 509호",
+     "박종철 열사",
+     "4·13 호헌 조치",
+     "호헌 철폐, 독재 타도"
+    ],
+    "identifies": "박종철 고문치사와 4·13 호헌 조치에 맞서 일어난 (가)는 1987년 6월 민주 항쟁이다.",
+    "correct": "6월 민주 항쟁의 결과 대통령 직선제 개헌을 약속한 6·29 민주화 선언이 발표되었다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "허정 과도 정부는 4·19 혁명으로 이승만이 하야한 뒤 출범하였다.",
+      "belongsTo": "4·19 혁명"
+     },
+     {
+      "n": 3,
+      "why": "굴욕적 한일 국교 정상화에 반대한 것은 1964년 6·3 시위이다.",
+      "belongsTo": "6·3 시위"
+     },
+     {
+      "n": 4,
+      "why": "소설 『소년이 온다』의 배경은 5·18 민주화 운동이다.",
+      "belongsTo": "5·18 민주화 운동"
+     },
+     {
+      "n": 5,
+      "why": "헌법재판소의 탄핵 인용으로 대통령이 파면된 것은 2017년 박근혜 대통령 등의 사례이다.",
+      "belongsTo": "2016~2017 촛불 집회"
+     }
+    ],
+    "point": "박종철·4·13 호헌 조치·이한열·'호헌 철폐 독재 타도' → 6월 민주 항쟁 → 6·29 선언·5년 단임 직선제."
+   },
+   "en": {
+    "clues": [
+     "Namyeong-dong anti-communist office, Room 509",
+     "the martyr Park Jong-cheol",
+     "the April 13 constitution-protection measure (4·13 호헌 조치)",
+     "'호헌 철폐, 독재 타도' (abolish the constitution-protection measure, down with dictatorship)"
+    ],
+    "identifies": "(가), which arose against Park Jong-cheol's torture death and the April 13 measure, is the 6월 민주 항쟁 (June Democratic Struggle, 1987).",
+    "correct": "The June Struggle produced the 6·29 선언 (June 29 Declaration) promising a constitutional amendment for direct presidential elections.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The Heo Jeong caretaker government was launched after Syngman Rhee resigned in the April 19 Revolution.",
+      "belongsTo": "April 19 Revolution"
+     },
+     {
+      "n": 3,
+      "why": "Opposing the humiliating normalization of relations with Japan was the June 3 protests of 1964.",
+      "belongsTo": "June 3 protests (1964)"
+     },
+     {
+      "n": 4,
+      "why": "Han Kang's novel 『소년이 온다』 (Human Acts) is set in the May 18 Gwangju Democratization Movement.",
+      "belongsTo": "May 18 Gwangju movement"
+     },
+     {
+      "n": 5,
+      "why": "A president removed by the Constitutional Court's impeachment ruling refers to cases such as President Park Geun-hye in 2017.",
+      "belongsTo": "Candlelight protests (2016–2017)"
+     }
+    ],
+    "point": "Park Jong-cheol, the April 13 measure, Lee Han-yeol, 'abolish the constitution-protection measure, down with dictatorship' → June Struggle → June 29 Declaration and the single 5-year direct-election presidency."
+   }
+  },
+  "48": {
+   "era": "현대",
+   "ko": {
+    "clues": [
+     "경제 협력 개발 기구(OECD) 가입 확정",
+     "한·미 자유 무역 협정(FTA) 체결"
+    ],
+    "identifies": "(가) OECD 가입은 1996년 김영삼 정부, (나) 한·미 FTA 타결은 2007년 노무현 정부 때이다.",
+    "correct": "1997년 외환 위기 이후 1998년 위기 극복을 위한 금 모으기 운동이 전개되었다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "함평 고구마 피해 보상 운동은 1970년대 후반 박정희 정부 때이다.",
+      "belongsTo": "박정희 정부"
+     },
+     {
+      "n": 2,
+      "why": "3저 호황은 1980년대 중후반 전두환 정부 때이다.",
+      "belongsTo": "전두환 정부"
+     },
+     {
+      "n": 4,
+      "why": "유상 매수·유상 분배의 농지 개혁법은 1949년 이승만 정부 때 제정되었다.",
+      "belongsTo": "이승만 정부"
+     },
+     {
+      "n": 5,
+      "why": "북방 외교와 중국 수교(1992)는 노태우 정부 때이다.",
+      "belongsTo": "노태우 정부"
+     }
+    ],
+    "point": "OECD 가입(1996) → 외환 위기·IMF(1997) → 금 모으기(1998) → 한·미 FTA 타결(2007)."
+   },
+   "en": {
+    "clues": [
+     "OECD membership confirmed",
+     "Korea-U.S. Free Trade Agreement (FTA) concluded"
+    ],
+    "identifies": "(가) OECD accession was in 1996 under Kim Young-sam; (나) the Korea-U.S. FTA was concluded in 2007 under Roh Moo-hyun.",
+    "correct": "After the 1997 foreign-exchange crisis, the 금 모으기 운동 (gold-collecting campaign) was carried out in 1998 to overcome it.",
+    "options": [
+     {
+      "n": 1,
+      "why": "The Hampyeong sweet-potato compensation movement was in the late 1970s under Park Chung-hee.",
+      "belongsTo": "Park Chung-hee government"
+     },
+     {
+      "n": 2,
+      "why": "The 3저 호황 (three-lows boom) was in the mid-to-late 1980s under Chun Doo-hwan.",
+      "belongsTo": "Chun Doo-hwan government"
+     },
+     {
+      "n": 4,
+      "why": "The Farmland Reform Act based on paid purchase and paid distribution was enacted in 1949 under Syngman Rhee.",
+      "belongsTo": "Syngman Rhee government"
+     },
+     {
+      "n": 5,
+      "why": "Northern diplomacy and ties with China (1992) were under Roh Tae-woo.",
+      "belongsTo": "Roh Tae-woo government"
+     }
+    ],
+    "point": "OECD (1996) → currency crisis & IMF (1997) → gold-collecting campaign (1998) → Korea-U.S. FTA (2007)."
+   }
+  },
+  "49": {
+   "era": "현대",
+   "ko": {
+    "clues": [
+     "남북 공동 번영을 위한 교류",
+     "개성 공단 사업 착공",
+     "개성 만월대 공동 발굴 사업 시작"
+    ],
+    "identifies": "개성 공단 착공(2003)과 만월대 남북 공동 발굴 시작(2007)이 이루어진 정부는 노무현 정부이다.",
+    "correct": "노무현 정부는 2007년 제2차 남북 정상 회담을 열어 10·4 남북 정상 선언을 발표하였다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "6·15 남북 공동 선언은 2000년 김대중 정부 때 채택되었다.",
+      "belongsTo": "김대중 정부"
+     },
+     {
+      "n": 2,
+      "why": "7·7 선언은 1988년 노태우 정부 때 발표되었다.",
+      "belongsTo": "노태우 정부"
+     },
+     {
+      "n": 3,
+      "why": "최초의 이산가족 고향 방문과 예술 공연단 교환은 1985년 전두환 정부 때이다.",
+      "belongsTo": "전두환 정부"
+     },
+     {
+      "n": 5,
+      "why": "평창 동계 올림픽 개막식 공동 입장은 2018년 문재인 정부 때이다.",
+      "belongsTo": "문재인 정부"
+     }
+    ],
+    "point": "김대중: 6·15 공동 선언(2000), 노무현: 개성 공단 착공·10·4 선언(2007), 전두환: 최초 이산가족 상봉(1985)."
+   },
+   "en": {
+    "clues": [
+     "exchanges for inter-Korean common prosperity",
+     "groundbreaking of the Kaesong Industrial Complex",
+     "start of the joint excavation of Manwoldae in Kaesong"
+    ],
+    "identifies": "The government under which the Kaesong Industrial Complex broke ground (2003) and the joint Manwoldae excavation began (2007) is the 노무현 (Roh Moo-hyun) government.",
+    "correct": "The Roh Moo-hyun government held the second inter-Korean summit in 2007 and issued the 10·4 남북 정상 선언 (October 4 Declaration).",
+    "options": [
+     {
+      "n": 1,
+      "why": "The 6·15 Joint Declaration was adopted in 2000 under Kim Dae-jung.",
+      "belongsTo": "Kim Dae-jung government"
+     },
+     {
+      "n": 2,
+      "why": "The 7·7 선언 (July 7 Declaration) was issued in 1988 under Roh Tae-woo.",
+      "belongsTo": "Roh Tae-woo government"
+     },
+     {
+      "n": 3,
+      "why": "The first separated-family hometown visits and art troupe exchange were in 1985 under Chun Doo-hwan.",
+      "belongsTo": "Chun Doo-hwan government"
+     },
+     {
+      "n": 5,
+      "why": "The joint entrance at the PyeongChang Winter Olympics opening ceremony was in 2018 under Moon Jae-in.",
+      "belongsTo": "Moon Jae-in government"
+     }
+    ],
+    "point": "Kim Dae-jung: June 15 Declaration (2000); Roh Moo-hyun: Kaesong groundbreaking, October 4 Declaration (2007); Chun Doo-hwan: first family reunions (1985)."
+   }
+  },
+  "50": {
+   "era": "개항기",
+   "ko": {
+    "clues": [
+     "불로동 고분군",
+     "신숭겸 장군 유적",
+     "경상 감영",
+     "계산 성당",
+     "2·28 민주 운동 기념 회관"
+    ],
+    "identifies": "불로동 고분군·신숭겸 장군 유적(공산 전투)·경상 감영·2·28 민주 운동이 있는 (가) 지역은 대구이다.",
+    "correct": "1907년 대구에서 김광제·서상돈 등의 발의로 국채 보상 운동이 시작되었다.",
+    "options": [
+     {
+      "n": 1,
+      "why": "공민왕이 홍건적의 침입을 피해 피란한 곳은 안동(복주)이다.",
+      "belongsTo": "안동"
+     },
+     {
+      "n": 3,
+      "why": "유계춘이 백낙신의 수탈에 맞서 봉기한 곳은 진주이다(1862).",
+      "belongsTo": "진주"
+     },
+     {
+      "n": 4,
+      "why": "박재혁이 폭탄 의거를 일으킨 곳은 부산 경찰서이다(1920).",
+      "belongsTo": "부산"
+     },
+     {
+      "n": 5,
+      "why": "김주열 군의 시신이 발견된 곳은 마산이다(1960).",
+      "belongsTo": "마산"
+     }
+    ],
+    "point": "대구: 공산 전투(신숭겸), 국채 보상 운동(1907), 2·28 민주 운동(1960) / 마산: 3·15 의거·김주열."
+   },
+   "en": {
+    "clues": [
+     "Bullo-dong tumuli",
+     "General Sin Sung-gyeom memorial site",
+     "Gyeongsang provincial office (경상 감영)",
+     "Gyesan Cathedral",
+     "February 28 Democratic Movement memorial hall"
+    ],
+    "identifies": "The region (가) with the Bullo-dong tumuli, Sin Sung-gyeom's site (Battle of Gongsan), the Gyeongsang provincial office and the February 28 movement is 대구 (Daegu).",
+    "correct": "In 1907 the 국채 보상 운동 (National Debt Repayment Movement) began in Daegu at the initiative of Kim Gwang-je, Seo Sang-don and others.",
+    "options": [
+     {
+      "n": 1,
+      "why": "King Gongmin fled from the Red Turban invasion to Andong (Bokju).",
+      "belongsTo": "Andong"
+     },
+     {
+      "n": 3,
+      "why": "Yu Gye-chun's uprising against Baek Nak-sin's extortion took place in Jinju (1862).",
+      "belongsTo": "Jinju"
+     },
+     {
+      "n": 4,
+      "why": "Park Jae-hyeok's bombing took place at the Busan police station (1920).",
+      "belongsTo": "Busan"
+     },
+     {
+      "n": 5,
+      "why": "The body of Kim Ju-yeol was found in Masan (1960).",
+      "belongsTo": "Masan"
+     }
+    ],
+    "point": "Daegu: Battle of Gongsan (Sin Sung-gyeom), Debt Repayment Movement (1907), Feb 28 movement (1960); Masan: March 15 protest and Kim Ju-yeol."
+   }
+  }
+ }
+}
